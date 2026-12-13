@@ -1,0 +1,18 @@
+# Local personal data never leaves the machine and never enters the repo
+data/
+*.mbox
+.env
+
+# ...except the fictional demo archive, which is safe to publish
+!samples/demo_archive/**/*.mbox
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# OS
+.DS_Store
+Thumbs.db

@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>PastSelf - ask your past self anything</title>
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+  <header class="top">
+    <div class="brand">
+      <span class="logo">◈</span>
+      <div>
+        <h1>PastSelf</h1>
+        <p data-i18n="tagline">Ask your past self anything. A decade of email, chats and notes, read in one pass by SubQ Savant.</p>
+      </div>
+    </div>
+    <div class="pills">
+      <span class="pill" data-i18n="pill.local">local-first</span>
+      <span class="pill accent">SubQ Savant · 4M context</span>
+      <select id="lang-select" class="pill lang" aria-label="Language">
+        <option value="en">EN</option>
+        <option value="es">ES</option>
+      </select>
+    </div>
+  </header>
+
+  <main class="layout">
+    <section class="ask card" aria-label="Ask your archive">
+      <h2 data-i18n="ask.title">What do you want to know?</h2>
+      <div class="ask-row">
+        <input
+          id="chat-question"
+          type="text"
+          autocomplete="off"
+          data-i18n-placeholder="ask.placeholder"
+          placeholder="Ask your archive anything… e.g. What did I promise and never deliver?"
+          aria-label="Your question"
+        />
+        <button id="chat-go" class="btn" data-i18n="ask.go">Ask</button>
+      </div>
+
+      <div class="quick">
+        <span class="quick-label" data-i18n="quick.label">Quick analyses</span>
+        <div class="quick-row">
+          <button class="quick-btn" data-mode="promises"><span class="qi">✍</span> <span data-i18n="quick.promises">Promises I never kept</span></button>
+          <button class="quick-btn" data-mode="contacts"><span class="qi">⏳</span> <span data-i18n="quick.contacts">Who I lost touch with</span></button>
+          <button class="quick-btn" data-mode="drift"><span class="qi">↯</span> <span data-i18n="quick.drift">Opinion drift…</span></button>
+        </div>
+        <div id="drift-input" class="inline-input hidden">
+          <input
+            id="drift-topic"
+            type="text"
+            autocomplete="off"
+            data-i18n-placeholder="quick.driftPlaceholder"
+            placeholder="Topic: remote work, crypto, a person, a city…"
+            aria-label="Drift topic"
+          />
+          <button id="drift-go" class="btn" data-i18n="quick.trace">Trace it</button>
+        </div>
+      </div>
+    </section>
+
+    <aside class="archive card" aria-label="Your archive">
+      <div class="archive-head">
+        <h2 data-i18n="archive.title">Your archive</h2>
+        <span id="archive-pill" class="pill hidden"></span>
+      </div>
+
+      <div id="archive-stats" class="hidden">
+        <div class="stat-line">
+          <span id="stat-docs" class="stat-number">0</span>
+          <span id="stat-caption" class="stat-caption"></span>
+        </div>
+        <div id="source-bars" class="source-bars"></div>
+        <div id="year-strip" class="year-strip"></div>
+        <div class="meter">
+          <div class="meter-label"><span data-i18n="archive.context">Context per question</span><span id="meter-text">0 / 4M</span></div>
+          <div class="meter-track"><div id="meter-fill" class="meter-fill"></div></div>
+        </div>
+      </div>
+
+      <div id="dropzone" class="dropzone" role="button" tabindex="0" aria-label="Upload archive files">
+        <input id="file-input" type="file" multiple hidden />
+        <span class="dz-plus">＋</span>
+        <span class="dz-text" data-i18n-html="archive.drop"><strong>Drop exports here</strong> or browse</span>
+        <small>.mbox · .txt · .json · .md · .html · .eml · .zip</small>
+      </div>
+      <div id="upload-status" class="upload-status hidden"></div>
+
+      <details class="files">
+        <summary><span data-i18n="archive.files">Files</span><span id="files-count" class="muted"></span></summary>
+        <div id="file-list" class="file-list"></div>
+      </details>
+
+      <div class="archive-actions">
+        <button id="scan-btn" class="btn ghost" data-i18n="archive.rescan">Rescan</button>
+        <button id="reset-btn" class="btn danger" data-i18n="archive.reset">Reset</button>
+      </div>
+      <div id="scan-error" class="error hidden"></div>
+    </aside>
+  </main>
+
+  <section id="results" class="results" aria-live="polite"></section>
+
+  <div id="cite-pop" class="cite-pop hidden"></div>
+
+  <footer class="foot">
+    <span data-i18n="footer.a">PastSelf keeps your archive in</span> <code>data/</code>
+    <span data-i18n="footer.b">on this machine. Questions are answered by</span>
+    <a href="https://subq.ai" target="_blank" rel="noreferrer">SubQ Savant</a>
+    <span data-i18n="footer.c">over the full context in a single request.</span>
+  </footer>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>
