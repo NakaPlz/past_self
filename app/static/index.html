@@ -41,7 +41,13 @@
       </div>
 
       <div class="quick">
-        <span class="quick-label" data-i18n="quick.label">Quick analyses</span>
+        <div class="quick-head">
+          <span class="quick-label" data-i18n="quick.label">Quick analyses</span>
+          <div class="segmented" role="group" aria-label="Reasoning effort">
+            <button class="seg" data-reasoning="low" data-i18n="reasoning.fast">Fast</button>
+            <button class="seg active" data-reasoning="high" data-i18n="reasoning.deep">Deep</button>
+          </div>
+        </div>
         <div class="quick-row">
           <button class="quick-btn" data-mode="promises"><span class="qi">✍</span> <span data-i18n="quick.promises">Promises I never kept</span></button>
           <button class="quick-btn" data-mode="contacts"><span class="qi">⏳</span> <span data-i18n="quick.contacts">Who I lost touch with</span></button>

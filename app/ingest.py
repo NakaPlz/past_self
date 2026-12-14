@@ -269,7 +269,7 @@ def parse_whatsapp(path: Path) -> list[Doc]:
             m = _ANDROID_LINE.match(ln)
         if m:
             flush()
-            d, mo, y, hh, mi, ss, ampm = (int(m.group(i)) if m.group(i) else None for i in range(1, 8))
+            d, mo, y, hh, mi, ss = (int(m.group(i)) if m.group(i) else None for i in range(1, 7))
             cur_ts = _wa_date(d, mo, y, hh, mi, ss, m.group(7), order)
             rest = m.group(8).strip()
             sm = _SENDER.match(rest)

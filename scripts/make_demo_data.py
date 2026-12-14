@@ -350,19 +350,25 @@ WORK_BODIES = [
     "Revenue note for the month: {project} paid, {client} is late again, and two proposals are "
     "out. If both land we are fine until spring. If one lands we are fine until March. "
     "I keep the spreadsheet updated in the shared folder, please don't edit it from memory.",
+    "Small win on {project}: {client} approved the whole system in one pass, no notes. "
+    "I don't trust it, but I'll take it. Preparing the handoff package now, fonts and licenses included.",
+    "I'm blocked on {project} until {client} sends the final copy. Meanwhile I sketched {n} layouts "
+    "for the cover and one of them is genuinely good. Sending the deck tonight so we can choose together.",
+    "Bad news on {project}: {client} wants to 'pause and revisit after the holidays'. "
+    "I'm going to propose a smaller continuation scope instead, otherwise the work dies in a folder. "
+    "Do you want in on that call?",
+    "I spent the morning reconciling the {project} files and the evening redoing what I reconciled. "
+    "Version control for designers is still a folder called FINAL_final_v3. I'm part of the problem.",
 ]
 
 WORK_REPLIES = [
-    "Got it. One thought before you send: tighten the intro. It is three sentences doing the "
-    "work of one. Otherwise I like it, especially the part where you say no.",
-    "Thanks for this. Can we do Thursday at 10? I'll bring the printed version and my "
-    "skeptical face.",
-    "Number looks right. I'll approve the invoice today. And yes, you should bill the extra "
-    "print tests next time, that is not a you problem.",
-    "Agreed on the direction. One small thing: the spacing on the last slide is off by what "
-    "looks like one grid unit. I know you know. I am saying it anyway.",
-    "I read the whole thing twice. It is good. The only thing missing is a page that says what "
-    "we are not doing, clients always relax when they see the fence.",
+    "Got it. One thought: can we tighten the deadline on this, or is it real?",
+    "Thanks, this is exactly what I needed. I'll take it from here.",
+    "Numbers look right. I'll approve the invoice today.",
+    "Can we do Thursday at 10 instead? I'll bring the printed version.",
+    "I read it twice. It's good. The only thing missing is a page that says what we are NOT doing.",
+    "Agreed on the direction. The spacing on the last slide looks one grid unit off, I know you know.",
+    "This is the best email I got all week. Let's ship it.",
 ]
 
 FAMILY_SUBJECTS = [
@@ -385,7 +391,7 @@ STUDIOS = [
 def filler_work() -> None:
     for studio, people, start, end in STUDIOS:
         for year in range(start, end + 1):
-            for _ in range(rng.randint(40, 55)):
+            for _ in range(rng.randint(220, 280)):
                 dt = datetime(year, rng.randint(1, 12), rng.randint(1, 27),
                               rng.randint(8, 20), rng.randint(0, 59))
                 frm, to = rng.sample(people, 2)
@@ -404,7 +410,7 @@ def filler_work() -> None:
 
 
 def filler_family() -> None:
-    for _ in range(150):
+    for _ in range(700):
         year = rng.randint(2014, 2024)
         subject, body = rng.choice(FAMILY_SUBJECTS)
         dt = datetime(year, rng.randint(1, 12), rng.randint(1, 27), rng.randint(9, 21), rng.randint(0, 59))
@@ -452,12 +458,28 @@ CHAT_LINES = [
     "today's mood: a serif with a hangover",
     "I finally framed the poster, the wall looks like a real apartment now",
     "when you visit I'll take you to the print shop, you'll lose your mind",
+    "I'm printing the zine tonight, come by if you want to see the mess",
+    "found a chair on the street, it's mine now, it's beautiful",
+    "the water delivery guy knows my name now. I've made it",
+    "I'm going to the type fair on Sunday, want to come?",
+    "my landlord painted the door blue without asking anyone",
+    "the client wants it 'more minimal but with more elements'. I'm fine. I'm fine",
+    "I made soup for the first time and it was actually good, I'm as surprised as you",
+    "there's a new cafe with no wifi and I got more done there in an hour than all week",
+    "I'm at the airport, flight delayed two hours, tell me a story",
+    "do you remember the name of that book you lent me in 2016",
+    "I finally organized the studio shelves. It will last three days",
+    "my neighbor is playing the same song on loop. send help",
+    "I had a dream we opened a store together and it was going great until the goat",
+    "random: what was the name of that tacos place we loved",
+    "I'm doing a no-phone Sunday. You're the only exception. Use it wisely",
 ]
 
 REPLIES = [
     "yes exactly", "hahaha", "ok deal", "I'll be there", "no idea, ask me tomorrow",
     "sending it now", "omg", "that's what I said!!", "true", "I'm on my way",
     "give me 10 min", "lol ok", "wait really?", "I love that", "no way",
+    "I'm dying", "same", "ok but later?", "call me when you can", "classic",
 ]
 
 
@@ -468,7 +490,7 @@ def filler_chats() -> None:
         ("Sunday Type", ["Sofia", "Mario"], 2014, 2019),
         ("Work - Northwind alumni", ["Jess", "Rachel"], 2014, 2024),
     ]:
-        for _ in range(150):
+        for _ in range(700):
             year = rng.randint(y0, y1)
             dt = datetime(year, rng.randint(1, 12), rng.randint(1, 27), rng.randint(9, 23), rng.randint(0, 59))
             author = rng.choice(people + [None, None])
@@ -476,7 +498,7 @@ def filler_chats() -> None:
             if rng.random() < 0.55:
                 wa((dt + timedelta(minutes=rng.randint(1, 40))).strftime("%Y-%m-%d %H:%M"),
                    chat, rng.choice(people + [None]), rng.choice(REPLIES))
-    for _ in range(120):
+    for _ in range(450):
         year = rng.randint(2014, 2020)
         dt = datetime(year, rng.randint(1, 12), rng.randint(1, 27), rng.randint(9, 23), rng.randint(0, 59))
         tg(dt.strftime("%Y-%m-%d %H:%M"), "Mario Fuentes",
@@ -518,7 +540,7 @@ def filler_notes() -> None:
         ("the studio", "Mesa is two desks, one plant, and a printer that only works if you "
          "talk to it first. It is a real studio."),
     ]
-    for _ in range(260):
+    for _ in range(900):
         year = rng.randint(2014, 2024)
         title, body = rng.choice(titles)
         NOTES.append((datetime(year, rng.randint(1, 12), rng.randint(1, 27),

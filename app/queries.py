@@ -202,6 +202,7 @@ def ask(
     sources: Optional[list[str]] = None,
     budget_tokens: int = 3_600_000,
     lang: str = "en",
+    reasoning_effort: Optional[str] = None,
 ) -> Answer:
     if mode not in ("promises", "contacts", "drift", "chat"):
         raise ValueError(f"Unknown mode: {mode}")
@@ -222,7 +223,13 @@ def ask(
 
     schema = {"promises": PROMISES_SCHEMA, "contacts": CONTACTS_SCHEMA, "drift": DRIFT_SCHEMA}.get(mode)
     max_tokens = 16_000 if mode == "chat" else 32_000
-    raw = savant.complete(system_prompt(lang), user, max_tokens=max_tokens, schema=schema)
+    raw = savant.complete(
+        system_prompt(lang),
+        user,
+        max_tokens=max_tokens,
+        schema=schema,
+        reasoning_effort=reasoning_effort,
+    )
 
     data = None
     text = raw

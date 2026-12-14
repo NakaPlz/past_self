@@ -1,0 +1,6 @@
+---
+title: type specimen
+date: 2024-08-26
+---
+
+Found a 1974 specimen book at the flea market. The margins are almost rude. I love it.

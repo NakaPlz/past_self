@@ -21,6 +21,8 @@ const I18N = {
     "quick.drift": "Opinion drift…",
     "quick.driftPlaceholder": "Topic: remote work, crypto, a person, a city…",
     "quick.trace": "Trace it",
+    "reasoning.fast": "Fast",
+    "reasoning.deep": "Deep",
     "archive.title": "Your archive",
     "archive.context": "Context per question",
     "archive.drop": "<strong>Drop exports here</strong> or browse",
@@ -77,6 +79,8 @@ const I18N = {
     "quick.drift": "Cambio de opinión…",
     "quick.driftPlaceholder": "Tema: trabajo remoto, cripto, una persona, una ciudad…",
     "quick.trace": "Trazar",
+    "reasoning.fast": "Rápido",
+    "reasoning.deep": "Profundo",
     "archive.title": "Tu archivo",
     "archive.context": "Contexto por pregunta",
     "archive.drop": "<strong>Suelta tus exports aquí</strong> o explora",
@@ -147,6 +151,7 @@ let citations = {};
 let busy = false;
 let lastStats = null;
 let hasAnswer = false;
+let reasoning = localStorage.getItem("pastself.reasoning") || "high";
 
 async function api(path, body) {
   const res = await fetch(path, {
@@ -474,7 +479,7 @@ async function runAsk(mode, extra = {}) {
   document.querySelectorAll(".quick-btn").forEach((el) => el.classList.toggle("active", el.dataset.mode === mode));
   const stop = loadingCard(modeTitle(mode));
   try {
-    const res = await api("/api/ask", { mode, lang, ...extra });
+    const res = await api("/api/ask", { mode, lang, reasoning, ...extra });
     citations = res.citations || {};
     const body =
       mode === "promises"
@@ -500,6 +505,15 @@ document.querySelectorAll(".quick-btn").forEach((el) => {
     $("#drift-input").classList.toggle("hidden", mode !== "drift");
     if (mode === "promises" || mode === "contacts") runAsk(mode);
     if (mode === "drift") $("#drift-topic").focus();
+  });
+});
+
+document.querySelectorAll(".seg").forEach((el) => {
+  el.classList.toggle("active", el.dataset.reasoning === reasoning);
+  el.addEventListener("click", () => {
+    reasoning = el.dataset.reasoning;
+    localStorage.setItem("pastself.reasoning", reasoning);
+    document.querySelectorAll(".seg").forEach((seg) => seg.classList.toggle("active", seg === el));
   });
 });
 

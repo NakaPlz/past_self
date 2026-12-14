@@ -24,7 +24,7 @@ A retrieval pipeline would fetch the wrong snippets: the promise and its follow-
 | `app/corpus.py` | Serializes the normalized archive into one compact context (document headers with stable ids, dates, senders, subjects), estimates tokens, and packs within the 4M-token window using a time-stratified strategy so no year disappears |
 | `app/queries.py` | Four one-shot long-context tasks: promise audit, lost contacts, opinion drift, free Q&A. The first three use Savant's **structured outputs** (`response_format: json_schema`) so results render as cards with evidence ids; free Q&A returns prose with `[DOC:<id>]` citations |
 
-The whole archive goes into a single user message per question: Savant reads the entire corpus, reasons, and answers with citations that the UI resolves back to the original documents.
+The whole archive goes into a single user message per question: Savant reads the entire corpus, reasons, and answers with citations that the UI resolves back to the original documents. A **Fast / Deep** toggle in the UI maps to Savant's `reasoning_effort` (`low` / `high`): fast for quick answers, deep for the full audit.
 
 ## Supported inputs
 
@@ -63,6 +63,15 @@ python scripts/make_demo_data.py
 ```
 
 then copy `samples/demo_archive/*` into `data/raw/` and scan. Everything in it is invented - persona, people, messages - so it is safe to show publicly.
+
+### Tests
+
+```bash
+pip install -r requirements-dev.txt
+python -m pytest
+```
+
+The suite (20 tests) covers the ingestion parsers (mbox, WhatsApp iOS/Android, Telegram, Markdown, HTML), corpus serialization, deduplication, time-stratified packing, the Savant query layer with a fake client, and the HTTP API including upload, zip-slip rejection and reset.
 
 ## Architecture
 

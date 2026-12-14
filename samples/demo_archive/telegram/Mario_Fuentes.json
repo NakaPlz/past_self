@@ -6,301 +6,1357 @@
   {
    "id": 1,
    "type": "message",
-   "date": "2014-01-16T10:19:00",
-   "date_unixtime": "1389878340",
-   "text": "the venue is called The Ladder?? incredible",
+   "date": "2014-01-01T21:14:00",
+   "date_unixtime": "1388621640",
+   "text": "I'm bringing the bad keyboard",
    "from": "Mario"
   },
   {
    "id": 2,
    "type": "message",
-   "date": "2014-02-09T20:09:00",
-   "date_unixtime": "1391987340",
-   "text": "practice moved to wednesday",
-   "from": "Alex Rivera"
+   "date": "2014-01-04T09:05:00",
+   "date_unixtime": "1388837100",
+   "text": "I'm bringing the bad keyboard",
+   "from": "Mario"
   },
   {
    "id": 3,
    "type": "message",
-   "date": "2014-05-23T22:33:00",
-   "date_unixtime": "1400895180",
-   "text": "the venue is called The Ladder?? incredible",
-   "from": "Mario"
+   "date": "2014-01-20T12:22:00",
+   "date_unixtime": "1390231320",
+   "text": "I'm bringing the bad keyboard",
+   "from": "Alex Rivera"
   },
   {
    "id": 4,
    "type": "message",
-   "date": "2014-06-13T21:59:00",
-   "date_unixtime": "1402707540",
+   "date": "2014-01-25T13:41:00",
+   "date_unixtime": "1390668060",
    "text": "the venue is called The Ladder?? incredible",
-   "from": "Alex Rivera"
+   "from": "Mario"
   },
   {
    "id": 5,
    "type": "message",
-   "date": "2014-06-15T10:20:00",
-   "date_unixtime": "1402838400",
+   "date": "2014-01-27T16:20:00",
+   "date_unixtime": "1390850400",
    "text": "the bass line is stuck in my head",
-   "from": "Alex Rivera"
+   "from": "Mario"
   },
   {
    "id": 6,
    "type": "message",
-   "date": "2014-06-22T20:59:00",
-   "date_unixtime": "1403481540",
-   "text": "new song idea: it's just one chord for 4 minutes",
-   "from": "Mario"
+   "date": "2014-02-02T18:12:00",
+   "date_unixtime": "1391375520",
+   "text": "I'm bringing the bad keyboard",
+   "from": "Alex Rivera"
   },
   {
    "id": 7,
    "type": "message",
-   "date": "2014-06-23T20:20:00",
-   "date_unixtime": "1403565600",
+   "date": "2014-02-12T19:13:00",
+   "date_unixtime": "1392243180",
    "text": "I'm running late, save me a soda",
    "from": "Alex Rivera"
   },
   {
    "id": 8,
    "type": "message",
-   "date": "2014-07-11T13:25:00",
-   "date_unixtime": "1405095900",
-   "text": "new song idea: it's just one chord for 4 minutes",
+   "date": "2014-02-13T18:19:00",
+   "date_unixtime": "1392326340",
+   "text": "practice moved to wednesday",
    "from": "Mario"
   },
   {
    "id": 9,
    "type": "message",
-   "date": "2014-07-26T13:26:00",
-   "date_unixtime": "1406391960",
-   "text": "the venue is called The Ladder?? incredible",
-   "from": "Mario"
+   "date": "2014-02-14T17:04:00",
+   "date_unixtime": "1392408240",
+   "text": "I'm running late, save me a soda",
+   "from": "Alex Rivera"
   },
   {
    "id": 10,
    "type": "message",
-   "date": "2014-09-12T14:05:00",
-   "date_unixtime": "1410541500",
-   "text": "I'm running late, save me a soda",
+   "date": "2014-02-19T15:40:00",
+   "date_unixtime": "1392835200",
+   "text": "the bass line is stuck in my head",
    "from": "Alex Rivera"
   },
   {
    "id": 11,
    "type": "message",
-   "date": "2014-10-07T12:49:00",
-   "date_unixtime": "1412696940",
-   "text": "practice moved to wednesday",
-   "from": "Alex Rivera"
-  },
-  {
-   "id": 12,
-   "type": "message",
-   "date": "2014-10-13T20:51:00",
-   "date_unixtime": "1413244260",
+   "date": "2014-02-21T17:06:00",
+   "date_unixtime": "1393013160",
    "text": "I'm running late, save me a soda",
    "from": "Mario"
   },
   {
+   "id": 12,
+   "type": "message",
+   "date": "2014-02-26T12:47:00",
+   "date_unixtime": "1393429620",
+   "text": "I'm bringing the bad keyboard",
+   "from": "Alex Rivera"
+  },
+  {
    "id": 13,
    "type": "message",
-   "date": "2014-11-24T23:03:00",
-   "date_unixtime": "1416880980",
-   "text": "practice moved to wednesday",
+   "date": "2014-03-07T09:22:00",
+   "date_unixtime": "1394194920",
+   "text": "the venue is called The Ladder?? incredible",
    "from": "Alex Rivera"
   },
   {
    "id": 14,
    "type": "message",
-   "date": "2014-12-15T17:52:00",
-   "date_unixtime": "1418676720",
+   "date": "2014-03-13T19:10:00",
+   "date_unixtime": "1394748600",
    "text": "I'm bringing the bad keyboard",
    "from": "Mario"
   },
   {
    "id": 15,
    "type": "message",
-   "date": "2014-12-21T22:05:00",
-   "date_unixtime": "1419210300",
-   "text": "listen to this demo, 30 seconds, tell me the drums aren't perfect",
+   "date": "2014-03-24T20:19:00",
+   "date_unixtime": "1395703140",
+   "text": "the bass line is stuck in my head",
    "from": "Mario"
   },
   {
    "id": 16,
    "type": "message",
-   "date": "2015-01-19T11:46:00",
-   "date_unixtime": "1421678760",
-   "text": "the venue is called The Ladder?? incredible",
+   "date": "2014-04-05T22:03:00",
+   "date_unixtime": "1396746180",
+   "text": "I'm running late, save me a soda",
    "from": "Mario"
   },
   {
    "id": 17,
    "type": "message",
-   "date": "2015-01-27T16:30:00",
-   "date_unixtime": "1422387000",
-   "text": "listen to this demo, 30 seconds, tell me the drums aren't perfect",
+   "date": "2014-04-07T21:07:00",
+   "date_unixtime": "1396915620",
+   "text": "I'm bringing the bad keyboard",
    "from": "Alex Rivera"
   },
   {
    "id": 18,
    "type": "message",
-   "date": "2015-03-03T21:09:00",
-   "date_unixtime": "1425427740",
-   "text": "I'm bringing the bad keyboard",
-   "from": "Mario"
-  },
-  {
-   "id": 19,
-   "type": "message",
-   "date": "2015-03-06T23:28:00",
-   "date_unixtime": "1425695280",
+   "date": "2014-04-10T19:45:00",
+   "date_unixtime": "1397169900",
    "text": "listen to this demo, 30 seconds, tell me the drums aren't perfect",
    "from": "Alex Rivera"
   },
   {
+   "id": 19,
+   "type": "message",
+   "date": "2014-04-11T17:16:00",
+   "date_unixtime": "1397247360",
+   "text": "listen to this demo, 30 seconds, tell me the drums aren't perfect",
+   "from": "Mario"
+  },
+  {
    "id": 20,
    "type": "message",
-   "date": "2015-06-15T11:26:00",
-   "date_unixtime": "1434378360",
-   "text": "practice moved to wednesday",
-   "from": "Mario"
+   "date": "2014-04-22T12:27:00",
+   "date_unixtime": "1398180420",
+   "text": "the bass line is stuck in my head",
+   "from": "Alex Rivera"
   },
   {
    "id": 21,
    "type": "message",
-   "date": "2015-06-24T19:18:00",
-   "date_unixtime": "1435184280",
-   "text": "I'm bringing the bad keyboard",
+   "date": "2014-05-02T18:13:00",
+   "date_unixtime": "1399065180",
+   "text": "practice moved to wednesday",
    "from": "Alex Rivera"
   },
   {
    "id": 22,
    "type": "message",
-   "date": "2015-08-14T18:18:00",
-   "date_unixtime": "1439587080",
-   "text": "practice moved to wednesday",
+   "date": "2014-05-03T18:32:00",
+   "date_unixtime": "1399152720",
+   "text": "the venue is called The Ladder?? incredible",
    "from": "Mario"
   },
   {
    "id": 23,
    "type": "message",
-   "date": "2015-09-20T20:22:00",
-   "date_unixtime": "1442791320",
-   "text": "I'm bringing the bad keyboard",
+   "date": "2014-05-06T23:05:00",
+   "date_unixtime": "1399428300",
+   "text": "the bass line is stuck in my head",
    "from": "Alex Rivera"
   },
   {
    "id": 24,
    "type": "message",
-   "date": "2015-11-13T17:48:00",
-   "date_unixtime": "1447447680",
+   "date": "2014-05-08T20:18:00",
+   "date_unixtime": "1399591080",
    "text": "the bass line is stuck in my head",
-   "from": "Mario"
+   "from": "Alex Rivera"
   },
   {
    "id": 25,
    "type": "message",
-   "date": "2015-12-03T22:38:00",
-   "date_unixtime": "1449193080",
-   "text": "I'm running late, save me a soda",
-   "from": "Mario"
+   "date": "2014-05-09T22:21:00",
+   "date_unixtime": "1399684860",
+   "text": "the bass line is stuck in my head",
+   "from": "Alex Rivera"
   },
   {
    "id": 26,
    "type": "message",
-   "date": "2015-12-14T20:37:00",
-   "date_unixtime": "1450136220",
-   "text": "I'm running late, save me a soda",
-   "from": "Mario"
+   "date": "2014-05-12T11:04:00",
+   "date_unixtime": "1399903440",
+   "text": "the venue is called The Ladder?? incredible",
+   "from": "Alex Rivera"
   },
   {
    "id": 27,
    "type": "message",
-   "date": "2016-01-11T17:57:00",
-   "date_unixtime": "1452545820",
-   "text": "the bass line is stuck in my head",
-   "from": "Mario"
+   "date": "2014-05-14T22:20:00",
+   "date_unixtime": "1400116800",
+   "text": "new song idea: it's just one chord for 4 minutes",
+   "from": "Alex Rivera"
   },
   {
    "id": 28,
    "type": "message",
-   "date": "2016-01-14T15:01:00",
-   "date_unixtime": "1452794460",
-   "text": "listen to this demo, 30 seconds, tell me the drums aren't perfect",
-   "from": "Alex Rivera"
+   "date": "2014-05-17T20:44:00",
+   "date_unixtime": "1400370240",
+   "text": "practice moved to wednesday",
+   "from": "Mario"
   },
   {
    "id": 29,
    "type": "message",
-   "date": "2016-01-19T21:03:00",
-   "date_unixtime": "1453248180",
-   "text": "the venue is called The Ladder?? incredible",
+   "date": "2014-05-18T17:23:00",
+   "date_unixtime": "1400444580",
+   "text": "new song idea: it's just one chord for 4 minutes",
    "from": "Alex Rivera"
   },
   {
    "id": 30,
    "type": "message",
-   "date": "2016-02-13T23:05:00",
-   "date_unixtime": "1455415500",
-   "text": "the bass line is stuck in my head",
-   "from": "Alex Rivera"
+   "date": "2014-06-02T11:32:00",
+   "date_unixtime": "1401719520",
+   "text": "I'm running late, save me a soda",
+   "from": "Mario"
   },
   {
    "id": 31,
    "type": "message",
-   "date": "2016-02-18T13:20:00",
-   "date_unixtime": "1455812400",
-   "text": "the venue is called The Ladder?? incredible",
-   "from": "Mario"
+   "date": "2014-06-03T14:35:00",
+   "date_unixtime": "1401816900",
+   "text": "practice moved to wednesday",
+   "from": "Alex Rivera"
   },
   {
    "id": 32,
    "type": "message",
-   "date": "2016-03-01T12:36:00",
-   "date_unixtime": "1456846560",
-   "text": "the bass line is stuck in my head",
+   "date": "2014-06-10T10:00:00",
+   "date_unixtime": "1402405200",
+   "text": "the venue is called The Ladder?? incredible",
    "from": "Alex Rivera"
   },
   {
    "id": 33,
    "type": "message",
-   "date": "2016-03-11T23:18:00",
-   "date_unixtime": "1457749080",
-   "text": "listen to this demo, 30 seconds, tell me the drums aren't perfect",
+   "date": "2014-06-12T20:12:00",
+   "date_unixtime": "1402614720",
+   "text": "the bass line is stuck in my head",
    "from": "Alex Rivera"
   },
   {
    "id": 34,
    "type": "message",
-   "date": "2016-03-13T23:32:00",
-   "date_unixtime": "1457922720",
-   "text": "the bass line is stuck in my head",
-   "from": "Mario"
+   "date": "2014-06-13T18:51:00",
+   "date_unixtime": "1402696260",
+   "text": "I'm bringing the bad keyboard",
+   "from": "Alex Rivera"
   },
   {
    "id": 35,
    "type": "message",
-   "date": "2016-03-18T14:42:00",
-   "date_unixtime": "1458322920",
-   "text": "the bass line is stuck in my head",
-   "from": "Alex Rivera"
+   "date": "2014-06-20T22:07:00",
+   "date_unixtime": "1403312820",
+   "text": "practice moved to wednesday",
+   "from": "Mario"
   },
   {
    "id": 36,
    "type": "message",
-   "date": "2016-04-03T21:28:00",
-   "date_unixtime": "1459729680",
+   "date": "2014-06-21T18:58:00",
+   "date_unixtime": "1403387880",
    "text": "practice moved to wednesday",
    "from": "Mario"
   },
   {
    "id": 37,
    "type": "message",
-   "date": "2016-04-07T23:33:00",
-   "date_unixtime": "1460082780",
-   "text": "the venue is called The Ladder?? incredible",
+   "date": "2014-06-23T23:22:00",
+   "date_unixtime": "1403576520",
+   "text": "I'm bringing the bad keyboard",
    "from": "Alex Rivera"
   },
   {
    "id": 38,
+   "type": "message",
+   "date": "2014-07-01T18:45:00",
+   "date_unixtime": "1404251100",
+   "text": "I'm bringing the bad keyboard",
+   "from": "Mario"
+  },
+  {
+   "id": 39,
+   "type": "message",
+   "date": "2014-07-01T21:54:00",
+   "date_unixtime": "1404262440",
+   "text": "the bass line is stuck in my head",
+   "from": "Alex Rivera"
+  },
+  {
+   "id": 40,
+   "type": "message",
+   "date": "2014-07-06T17:53:00",
+   "date_unixtime": "1404679980",
+   "text": "listen to this demo, 30 seconds, tell me the drums aren't perfect",
+   "from": "Alex Rivera"
+  },
+  {
+   "id": 41,
+   "type": "message",
+   "date": "2014-07-08T21:50:00",
+   "date_unixtime": "1404867000",
+   "text": "the bass line is stuck in my head",
+   "from": "Mario"
+  },
+  {
+   "id": 42,
+   "type": "message",
+   "date": "2014-07-13T10:59:00",
+   "date_unixtime": "1405259940",
+   "text": "the venue is called The Ladder?? incredible",
+   "from": "Alex Rivera"
+  },
+  {
+   "id": 43,
+   "type": "message",
+   "date": "2014-07-13T18:43:00",
+   "date_unixtime": "1405287780",
+   "text": "new song idea: it's just one chord for 4 minutes",
+   "from": "Alex Rivera"
+  },
+  {
+   "id": 44,
+   "type": "message",
+   "date": "2014-07-16T16:16:00",
+   "date_unixtime": "1405538160",
+   "text": "I'm bringing the bad keyboard",
+   "from": "Alex Rivera"
+  },
+  {
+   "id": 45,
+   "type": "message",
+   "date": "2014-07-25T19:14:00",
+   "date_unixtime": "1406326440",
+   "text": "new song idea: it's just one chord for 4 minutes",
+   "from": "Alex Rivera"
+  },
+  {
+   "id": 46,
+   "type": "message",
+   "date": "2014-08-01T18:44:00",
+   "date_unixtime": "1406929440",
+   "text": "new song idea: it's just one chord for 4 minutes",
+   "from": "Alex Rivera"
+  },
+  {
+   "id": 47,
+   "type": "message",
+   "date": "2014-08-11T10:08:00",
+   "date_unixtime": "1407762480",
+   "text": "the venue is called The Ladder?? incredible",
+   "from": "Mario"
+  },
+  {
+   "id": 48,
+   "type": "message",
+   "date": "2014-08-13T14:38:00",
+   "date_unixtime": "1407951480",
+   "text": "new song idea: it's just one chord for 4 minutes",
+   "from": "Mario"
+  },
+  {
+   "id": 49,
+   "type": "message",
+   "date": "2014-08-23T12:01:00",
+   "date_unixtime": "1408806060",
+   "text": "I'm bringing the bad keyboard",
+   "from": "Alex Rivera"
+  },
+  {
+   "id": 50,
+   "type": "message",
+   "date": "2014-08-23T16:03:00",
+   "date_unixtime": "1408820580",
+   "text": "the bass line is stuck in my head",
+   "from": "Alex Rivera"
+  },
+  {
+   "id": 51,
+   "type": "message",
+   "date": "2014-09-15T22:57:00",
+   "date_unixtime": "1410832620",
+   "text": "new song idea: it's just one chord for 4 minutes",
+   "from": "Alex Rivera"
+  },
+  {
+   "id": 52,
+   "type": "message",
+   "date": "2014-09-19T14:18:00",
+   "date_unixtime": "1411147080",
+   "text": "the venue is called The Ladder?? incredible",
+   "from": "Mario"
+  },
+  {
+   "id": 53,
+   "type": "message",
+   "date": "2014-09-21T19:34:00",
+   "date_unixtime": "1411338840",
+   "text": "new song idea: it's just one chord for 4 minutes",
+   "from": "Mario"
+  },
+  {
+   "id": 54,
+   "type": "message",
+   "date": "2014-09-24T12:36:00",
+   "date_unixtime": "1411572960",
+   "text": "the venue is called The Ladder?? incredible",
+   "from": "Mario"
+  },
+  {
+   "id": 55,
+   "type": "message",
+   "date": "2014-10-06T21:08:00",
+   "date_unixtime": "1412640480",
+   "text": "the venue is called The Ladder?? incredible",
+   "from": "Alex Rivera"
+  },
+  {
+   "id": 56,
+   "type": "message",
+   "date": "2014-10-09T21:28:00",
+   "date_unixtime": "1412900880",
+   "text": "the bass line is stuck in my head",
+   "from": "Alex Rivera"
+  },
+  {
+   "id": 57,
+   "type": "message",
+   "date": "2014-10-11T09:55:00",
+   "date_unixtime": "1413032100",
+   "text": "I'm running late, save me a soda",
+   "from": "Alex Rivera"
+  },
+  {
+   "id": 58,
+   "type": "message",
+   "date": "2014-10-20T15:21:00",
+   "date_unixtime": "1413829260",
+   "text": "practice moved to wednesday",
+   "from": "Mario"
+  },
+  {
+   "id": 59,
+   "type": "message",
+   "date": "2014-11-05T23:29:00",
+   "date_unixtime": "1415240940",
+   "text": "I'm bringing the bad keyboard",
+   "from": "Mario"
+  },
+  {
+   "id": 60,
+   "type": "message",
+   "date": "2014-11-06T09:46:00",
+   "date_unixtime": "1415277960",
+   "text": "I'm running late, save me a soda",
+   "from": "Alex Rivera"
+  },
+  {
+   "id": 61,
+   "type": "message",
+   "date": "2014-11-07T09:20:00",
+   "date_unixtime": "1415362800",
+   "text": "listen to this demo, 30 seconds, tell me the drums aren't perfect",
+   "from": "Alex Rivera"
+  },
+  {
+   "id": 62,
+   "type": "message",
+   "date": "2014-11-09T22:41:00",
+   "date_unixtime": "1415583660",
+   "text": "I'm bringing the bad keyboard",
+   "from": "Mario"
+  },
+  {
+   "id": 63,
+   "type": "message",
+   "date": "2014-11-18T14:22:00",
+   "date_unixtime": "1416331320",
+   "text": "I'm running late, save me a soda",
+   "from": "Alex Rivera"
+  },
+  {
+   "id": 64,
+   "type": "message",
+   "date": "2014-11-19T09:18:00",
+   "date_unixtime": "1416399480",
+   "text": "I'm running late, save me a soda",
+   "from": "Mario"
+  },
+  {
+   "id": 65,
+   "type": "message",
+   "date": "2014-11-23T15:07:00",
+   "date_unixtime": "1416766020",
+   "text": "the venue is called The Ladder?? incredible",
+   "from": "Alex Rivera"
+  },
+  {
+   "id": 66,
+   "type": "message",
+   "date": "2014-11-27T19:47:00",
+   "date_unixtime": "1417128420",
+   "text": "new song idea: it's just one chord for 4 minutes",
+   "from": "Alex Rivera"
+  },
+  {
+   "id": 67,
+   "type": "message",
+   "date": "2014-12-04T21:02:00",
+   "date_unixtime": "1417737720",
+   "text": "the bass line is stuck in my head",
+   "from": "Alex Rivera"
+  },
+  {
+   "id": 68,
+   "type": "message",
+   "date": "2014-12-06T21:57:00",
+   "date_unixtime": "1417913820",
+   "text": "listen to this demo, 30 seconds, tell me the drums aren't perfect",
+   "from": "Alex Rivera"
+  },
+  {
+   "id": 69,
+   "type": "message",
+   "date": "2014-12-14T22:27:00",
+   "date_unixtime": "1418606820",
+   "text": "the venue is called The Ladder?? incredible",
+   "from": "Alex Rivera"
+  },
+  {
+   "id": 70,
+   "type": "message",
+   "date": "2014-12-17T21:46:00",
+   "date_unixtime": "1418863560",
+   "text": "listen to this demo, 30 seconds, tell me the drums aren't perfect",
+   "from": "Mario"
+  },
+  {
+   "id": 71,
+   "type": "message",
+   "date": "2014-12-20T23:50:00",
+   "date_unixtime": "1419130200",
+   "text": "the venue is called The Ladder?? incredible",
+   "from": "Mario"
+  },
+  {
+   "id": 72,
+   "type": "message",
+   "date": "2014-12-22T18:53:00",
+   "date_unixtime": "1419285180",
+   "text": "practice moved to wednesday",
+   "from": "Mario"
+  },
+  {
+   "id": 73,
+   "type": "message",
+   "date": "2014-12-26T14:27:00",
+   "date_unixtime": "1419614820",
+   "text": "new song idea: it's just one chord for 4 minutes",
+   "from": "Alex Rivera"
+  },
+  {
+   "id": 74,
+   "type": "message",
+   "date": "2015-01-07T22:26:00",
+   "date_unixtime": "1420680360",
+   "text": "listen to this demo, 30 seconds, tell me the drums aren't perfect",
+   "from": "Mario"
+  },
+  {
+   "id": 75,
+   "type": "message",
+   "date": "2015-01-09T09:43:00",
+   "date_unixtime": "1420807380",
+   "text": "listen to this demo, 30 seconds, tell me the drums aren't perfect",
+   "from": "Mario"
+  },
+  {
+   "id": 76,
+   "type": "message",
+   "date": "2015-01-14T15:38:00",
+   "date_unixtime": "1421260680",
+   "text": "practice moved to wednesday",
+   "from": "Alex Rivera"
+  },
+  {
+   "id": 77,
+   "type": "message",
+   "date": "2015-01-17T23:16:00",
+   "date_unixtime": "1421547360",
+   "text": "new song idea: it's just one chord for 4 minutes",
+   "from": "Alex Rivera"
+  },
+  {
+   "id": 78,
+   "type": "message",
+   "date": "2015-01-21T12:22:00",
+   "date_unixtime": "1421853720",
+   "text": "I'm bringing the bad keyboard",
+   "from": "Mario"
+  },
+  {
+   "id": 79,
+   "type": "message",
+   "date": "2015-01-23T13:45:00",
+   "date_unixtime": "1422031500",
+   "text": "practice moved to wednesday",
+   "from": "Alex Rivera"
+  },
+  {
+   "id": 80,
+   "type": "message",
+   "date": "2015-01-26T20:19:00",
+   "date_unixtime": "1422314340",
+   "text": "listen to this demo, 30 seconds, tell me the drums aren't perfect",
+   "from": "Mario"
+  },
+  {
+   "id": 81,
+   "type": "message",
+   "date": "2015-02-08T18:15:00",
+   "date_unixtime": "1423430100",
+   "text": "the venue is called The Ladder?? incredible",
+   "from": "Mario"
+  },
+  {
+   "id": 82,
+   "type": "message",
+   "date": "2015-02-09T17:50:00",
+   "date_unixtime": "1423515000",
+   "text": "I'm running late, save me a soda",
+   "from": "Mario"
+  },
+  {
+   "id": 83,
+   "type": "message",
+   "date": "2015-02-13T09:56:00",
+   "date_unixtime": "1423832160",
+   "text": "the venue is called The Ladder?? incredible",
+   "from": "Alex Rivera"
+  },
+  {
+   "id": 84,
+   "type": "message",
+   "date": "2015-02-21T19:25:00",
+   "date_unixtime": "1424557500",
+   "text": "the bass line is stuck in my head",
+   "from": "Alex Rivera"
+  },
+  {
+   "id": 85,
+   "type": "message",
+   "date": "2015-02-27T10:46:00",
+   "date_unixtime": "1425044760",
+   "text": "I'm bringing the bad keyboard",
+   "from": "Mario"
+  },
+  {
+   "id": 86,
+   "type": "message",
+   "date": "2015-03-02T20:15:00",
+   "date_unixtime": "1425338100",
+   "text": "the venue is called The Ladder?? incredible",
+   "from": "Mario"
+  },
+  {
+   "id": 87,
+   "type": "message",
+   "date": "2015-03-12T14:50:00",
+   "date_unixtime": "1426182600",
+   "text": "new song idea: it's just one chord for 4 minutes",
+   "from": "Alex Rivera"
+  },
+  {
+   "id": 88,
+   "type": "message",
+   "date": "2015-03-15T14:25:00",
+   "date_unixtime": "1426440300",
+   "text": "I'm running late, save me a soda",
+   "from": "Alex Rivera"
+  },
+  {
+   "id": 89,
+   "type": "message",
+   "date": "2015-04-01T15:17:00",
+   "date_unixtime": "1427912220",
+   "text": "the venue is called The Ladder?? incredible",
+   "from": "Alex Rivera"
+  },
+  {
+   "id": 90,
+   "type": "message",
+   "date": "2015-04-11T15:51:00",
+   "date_unixtime": "1428778260",
+   "text": "new song idea: it's just one chord for 4 minutes",
+   "from": "Alex Rivera"
+  },
+  {
+   "id": 91,
+   "type": "message",
+   "date": "2015-04-12T12:10:00",
+   "date_unixtime": "1428851400",
+   "text": "listen to this demo, 30 seconds, tell me the drums aren't perfect",
+   "from": "Alex Rivera"
+  },
+  {
+   "id": 92,
+   "type": "message",
+   "date": "2015-04-13T23:51:00",
+   "date_unixtime": "1428979860",
+   "text": "listen to this demo, 30 seconds, tell me the drums aren't perfect",
+   "from": "Alex Rivera"
+  },
+  {
+   "id": 93,
+   "type": "message",
+   "date": "2015-04-25T10:14:00",
+   "date_unixtime": "1429967640",
+   "text": "new song idea: it's just one chord for 4 minutes",
+   "from": "Mario"
+  },
+  {
+   "id": 94,
+   "type": "message",
+   "date": "2015-04-27T16:24:00",
+   "date_unixtime": "1430162640",
+   "text": "I'm running late, save me a soda",
+   "from": "Mario"
+  },
+  {
+   "id": 95,
+   "type": "message",
+   "date": "2015-05-03T09:34:00",
+   "date_unixtime": "1430656440",
+   "text": "I'm running late, save me a soda",
+   "from": "Mario"
+  },
+  {
+   "id": 96,
+   "type": "message",
+   "date": "2015-05-03T13:36:00",
+   "date_unixtime": "1430670960",
+   "text": "listen to this demo, 30 seconds, tell me the drums aren't perfect",
+   "from": "Mario"
+  },
+  {
+   "id": 97,
+   "type": "message",
+   "date": "2015-05-07T16:49:00",
+   "date_unixtime": "1431028140",
+   "text": "new song idea: it's just one chord for 4 minutes",
+   "from": "Alex Rivera"
+  },
+  {
+   "id": 98,
+   "type": "message",
+   "date": "2015-05-14T22:21:00",
+   "date_unixtime": "1431652860",
+   "text": "new song idea: it's just one chord for 4 minutes",
+   "from": "Mario"
+  },
+  {
+   "id": 99,
+   "type": "message",
+   "date": "2015-05-18T17:35:00",
+   "date_unixtime": "1431981300",
+   "text": "new song idea: it's just one chord for 4 minutes",
+   "from": "Alex Rivera"
+  },
+  {
+   "id": 100,
+   "type": "message",
+   "date": "2015-05-20T19:15:00",
+   "date_unixtime": "1432160100",
+   "text": "listen to this demo, 30 seconds, tell me the drums aren't perfect",
+   "from": "Mario"
+  },
+  {
+   "id": 101,
+   "type": "message",
+   "date": "2015-05-21T23:51:00",
+   "date_unixtime": "1432263060",
+   "text": "new song idea: it's just one chord for 4 minutes",
+   "from": "Alex Rivera"
+  },
+  {
+   "id": 102,
+   "type": "message",
+   "date": "2015-05-22T15:47:00",
+   "date_unixtime": "1432320420",
+   "text": "listen to this demo, 30 seconds, tell me the drums aren't perfect",
+   "from": "Mario"
+  },
+  {
+   "id": 103,
+   "type": "message",
+   "date": "2015-06-06T22:39:00",
+   "date_unixtime": "1433641140",
+   "text": "I'm running late, save me a soda",
+   "from": "Mario"
+  },
+  {
+   "id": 104,
+   "type": "message",
+   "date": "2015-06-08T10:30:00",
+   "date_unixtime": "1433770200",
+   "text": "listen to this demo, 30 seconds, tell me the drums aren't perfect",
+   "from": "Mario"
+  },
+  {
+   "id": 105,
+   "type": "message",
+   "date": "2015-06-14T10:06:00",
+   "date_unixtime": "1434287160",
+   "text": "I'm bringing the bad keyboard",
+   "from": "Alex Rivera"
+  },
+  {
+   "id": 106,
+   "type": "message",
+   "date": "2015-06-17T19:54:00",
+   "date_unixtime": "1434581640",
+   "text": "listen to this demo, 30 seconds, tell me the drums aren't perfect",
+   "from": "Alex Rivera"
+  },
+  {
+   "id": 107,
+   "type": "message",
+   "date": "2015-06-20T17:01:00",
+   "date_unixtime": "1434830460",
+   "text": "practice moved to wednesday",
+   "from": "Mario"
+  },
+  {
+   "id": 108,
+   "type": "message",
+   "date": "2015-06-22T13:28:00",
+   "date_unixtime": "1434990480",
+   "text": "I'm running late, save me a soda",
+   "from": "Mario"
+  },
+  {
+   "id": 109,
+   "type": "message",
+   "date": "2015-06-24T17:56:00",
+   "date_unixtime": "1435179360",
+   "text": "I'm running late, save me a soda",
+   "from": "Mario"
+  },
+  {
+   "id": 110,
+   "type": "message",
+   "date": "2015-06-26T15:50:00",
+   "date_unixtime": "1435344600",
+   "text": "listen to this demo, 30 seconds, tell me the drums aren't perfect",
+   "from": "Alex Rivera"
+  },
+  {
+   "id": 111,
+   "type": "message",
+   "date": "2015-07-01T14:35:00",
+   "date_unixtime": "1435772100",
+   "text": "practice moved to wednesday",
+   "from": "Alex Rivera"
+  },
+  {
+   "id": 112,
+   "type": "message",
+   "date": "2015-07-01T17:50:00",
+   "date_unixtime": "1435783800",
+   "text": "the bass line is stuck in my head",
+   "from": "Alex Rivera"
+  },
+  {
+   "id": 113,
+   "type": "message",
+   "date": "2015-07-04T11:56:00",
+   "date_unixtime": "1436021760",
+   "text": "new song idea: it's just one chord for 4 minutes",
+   "from": "Alex Rivera"
+  },
+  {
+   "id": 114,
+   "type": "message",
+   "date": "2015-07-10T13:25:00",
+   "date_unixtime": "1436545500",
+   "text": "I'm running late, save me a soda",
+   "from": "Alex Rivera"
+  },
+  {
+   "id": 115,
+   "type": "message",
+   "date": "2015-07-17T15:25:00",
+   "date_unixtime": "1437157500",
+   "text": "new song idea: it's just one chord for 4 minutes",
+   "from": "Mario"
+  },
+  {
+   "id": 116,
+   "type": "message",
+   "date": "2015-07-18T23:56:00",
+   "date_unixtime": "1437274560",
+   "text": "practice moved to wednesday",
+   "from": "Alex Rivera"
+  },
+  {
+   "id": 117,
+   "type": "message",
+   "date": "2015-07-26T14:26:00",
+   "date_unixtime": "1437931560",
+   "text": "listen to this demo, 30 seconds, tell me the drums aren't perfect",
+   "from": "Mario"
+  },
+  {
+   "id": 118,
+   "type": "message",
+   "date": "2015-08-09T16:05:00",
+   "date_unixtime": "1439147100",
+   "text": "listen to this demo, 30 seconds, tell me the drums aren't perfect",
+   "from": "Mario"
+  },
+  {
+   "id": 119,
+   "type": "message",
+   "date": "2015-08-17T17:47:00",
+   "date_unixtime": "1439844420",
+   "text": "the bass line is stuck in my head",
+   "from": "Mario"
+  },
+  {
+   "id": 120,
+   "type": "message",
+   "date": "2015-08-17T23:53:00",
+   "date_unixtime": "1439866380",
+   "text": "I'm bringing the bad keyboard",
+   "from": "Mario"
+  },
+  {
+   "id": 121,
+   "type": "message",
+   "date": "2015-08-19T17:29:00",
+   "date_unixtime": "1440016140",
+   "text": "I'm running late, save me a soda",
+   "from": "Mario"
+  },
+  {
+   "id": 122,
+   "type": "message",
+   "date": "2015-08-25T22:40:00",
+   "date_unixtime": "1440553200",
+   "text": "practice moved to wednesday",
+   "from": "Mario"
+  },
+  {
+   "id": 123,
+   "type": "message",
+   "date": "2015-08-27T09:47:00",
+   "date_unixtime": "1440679620",
+   "text": "I'm bringing the bad keyboard",
+   "from": "Alex Rivera"
+  },
+  {
+   "id": 124,
+   "type": "message",
+   "date": "2015-09-01T11:16:00",
+   "date_unixtime": "1441116960",
+   "text": "the bass line is stuck in my head",
+   "from": "Alex Rivera"
+  },
+  {
+   "id": 125,
+   "type": "message",
+   "date": "2015-09-07T21:53:00",
+   "date_unixtime": "1441673580",
+   "text": "listen to this demo, 30 seconds, tell me the drums aren't perfect",
+   "from": "Mario"
+  },
+  {
+   "id": 126,
+   "type": "message",
+   "date": "2015-09-07T22:36:00",
+   "date_unixtime": "1441676160",
+   "text": "I'm running late, save me a soda",
+   "from": "Alex Rivera"
+  },
+  {
+   "id": 127,
+   "type": "message",
+   "date": "2015-09-14T23:53:00",
+   "date_unixtime": "1442285580",
+   "text": "the bass line is stuck in my head",
+   "from": "Mario"
+  },
+  {
+   "id": 128,
+   "type": "message",
+   "date": "2015-09-19T23:34:00",
+   "date_unixtime": "1442716440",
+   "text": "I'm bringing the bad keyboard",
+   "from": "Alex Rivera"
+  },
+  {
+   "id": 129,
+   "type": "message",
+   "date": "2015-09-21T19:54:00",
+   "date_unixtime": "1442876040",
+   "text": "I'm running late, save me a soda",
+   "from": "Alex Rivera"
+  },
+  {
+   "id": 130,
+   "type": "message",
+   "date": "2015-09-24T11:49:00",
+   "date_unixtime": "1443106140",
+   "text": "practice moved to wednesday",
+   "from": "Mario"
+  },
+  {
+   "id": 131,
+   "type": "message",
+   "date": "2015-10-03T14:33:00",
+   "date_unixtime": "1443893580",
+   "text": "new song idea: it's just one chord for 4 minutes",
+   "from": "Alex Rivera"
+  },
+  {
+   "id": 132,
+   "type": "message",
+   "date": "2015-10-07T11:51:00",
+   "date_unixtime": "1444229460",
+   "text": "new song idea: it's just one chord for 4 minutes",
+   "from": "Alex Rivera"
+  },
+  {
+   "id": 133,
+   "type": "message",
+   "date": "2015-10-12T09:11:00",
+   "date_unixtime": "1444651860",
+   "text": "I'm running late, save me a soda",
+   "from": "Mario"
+  },
+  {
+   "id": 134,
+   "type": "message",
+   "date": "2015-10-24T19:15:00",
+   "date_unixtime": "1445724900",
+   "text": "the bass line is stuck in my head",
+   "from": "Alex Rivera"
+  },
+  {
+   "id": 135,
+   "type": "message",
+   "date": "2015-11-08T18:26:00",
+   "date_unixtime": "1447017960",
+   "text": "practice moved to wednesday",
+   "from": "Alex Rivera"
+  },
+  {
+   "id": 136,
+   "type": "message",
+   "date": "2015-11-17T11:51:00",
+   "date_unixtime": "1447771860",
+   "text": "practice moved to wednesday",
+   "from": "Mario"
+  },
+  {
+   "id": 137,
+   "type": "message",
+   "date": "2015-11-22T17:46:00",
+   "date_unixtime": "1448225160",
+   "text": "the bass line is stuck in my head",
+   "from": "Alex Rivera"
+  },
+  {
+   "id": 138,
+   "type": "message",
+   "date": "2015-11-24T10:52:00",
+   "date_unixtime": "1448373120",
+   "text": "the venue is called The Ladder?? incredible",
+   "from": "Mario"
+  },
+  {
+   "id": 139,
+   "type": "message",
+   "date": "2015-11-24T13:58:00",
+   "date_unixtime": "1448384280",
+   "text": "I'm running late, save me a soda",
+   "from": "Mario"
+  },
+  {
+   "id": 140,
+   "type": "message",
+   "date": "2015-12-09T15:00:00",
+   "date_unixtime": "1449684000",
+   "text": "practice moved to wednesday",
+   "from": "Mario"
+  },
+  {
+   "id": 141,
+   "type": "message",
+   "date": "2015-12-17T20:15:00",
+   "date_unixtime": "1450394100",
+   "text": "I'm running late, save me a soda",
+   "from": "Mario"
+  },
+  {
+   "id": 142,
+   "type": "message",
+   "date": "2015-12-22T18:58:00",
+   "date_unixtime": "1450821480",
+   "text": "new song idea: it's just one chord for 4 minutes",
+   "from": "Mario"
+  },
+  {
+   "id": 143,
+   "type": "message",
+   "date": "2015-12-26T14:20:00",
+   "date_unixtime": "1451150400",
+   "text": "I'm running late, save me a soda",
+   "from": "Mario"
+  },
+  {
+   "id": 144,
+   "type": "message",
+   "date": "2016-01-01T20:01:00",
+   "date_unixtime": "1451689260",
+   "text": "I'm bringing the bad keyboard",
+   "from": "Mario"
+  },
+  {
+   "id": 145,
+   "type": "message",
+   "date": "2016-01-04T20:00:00",
+   "date_unixtime": "1451948400",
+   "text": "I'm bringing the bad keyboard",
+   "from": "Mario"
+  },
+  {
+   "id": 146,
+   "type": "message",
+   "date": "2016-01-10T10:18:00",
+   "date_unixtime": "1452431880",
+   "text": "I'm bringing the bad keyboard",
+   "from": "Alex Rivera"
+  },
+  {
+   "id": 147,
+   "type": "message",
+   "date": "2016-01-22T19:49:00",
+   "date_unixtime": "1453502940",
+   "text": "I'm bringing the bad keyboard",
+   "from": "Alex Rivera"
+  },
+  {
+   "id": 148,
+   "type": "message",
+   "date": "2016-01-27T22:52:00",
+   "date_unixtime": "1453945920",
+   "text": "the bass line is stuck in my head",
+   "from": "Mario"
+  },
+  {
+   "id": 149,
+   "type": "message",
+   "date": "2016-02-01T09:17:00",
+   "date_unixtime": "1454329020",
+   "text": "the bass line is stuck in my head",
+   "from": "Mario"
+  },
+  {
+   "id": 150,
+   "type": "message",
+   "date": "2016-02-02T10:26:00",
+   "date_unixtime": "1454419560",
+   "text": "I'm bringing the bad keyboard",
+   "from": "Mario"
+  },
+  {
+   "id": 151,
+   "type": "message",
+   "date": "2016-02-04T10:56:00",
+   "date_unixtime": "1454594160",
+   "text": "practice moved to wednesday",
+   "from": "Mario"
+  },
+  {
+   "id": 152,
+   "type": "message",
+   "date": "2016-02-06T20:00:00",
+   "date_unixtime": "1454799600",
+   "text": "the bass line is stuck in my head",
+   "from": "Alex Rivera"
+  },
+  {
+   "id": 153,
+   "type": "message",
+   "date": "2016-02-12T11:19:00",
+   "date_unixtime": "1455286740",
+   "text": "listen to this demo, 30 seconds, tell me the drums aren't perfect",
+   "from": "Alex Rivera"
+  },
+  {
+   "id": 154,
+   "type": "message",
+   "date": "2016-02-13T15:29:00",
+   "date_unixtime": "1455388140",
+   "text": "practice moved to wednesday",
+   "from": "Alex Rivera"
+  },
+  {
+   "id": 155,
+   "type": "message",
+   "date": "2016-02-17T10:25:00",
+   "date_unixtime": "1455715500",
+   "text": "new song idea: it's just one chord for 4 minutes",
+   "from": "Alex Rivera"
+  },
+  {
+   "id": 156,
+   "type": "message",
+   "date": "2016-02-20T16:59:00",
+   "date_unixtime": "1455998340",
+   "text": "the bass line is stuck in my head",
+   "from": "Alex Rivera"
+  },
+  {
+   "id": 157,
+   "type": "message",
+   "date": "2016-02-21T10:15:00",
+   "date_unixtime": "1456060500",
+   "text": "the bass line is stuck in my head",
+   "from": "Alex Rivera"
+  },
+  {
+   "id": 158,
+   "type": "message",
+   "date": "2016-02-24T16:21:00",
+   "date_unixtime": "1456341660",
+   "text": "I'm running late, save me a soda",
+   "from": "Alex Rivera"
+  },
+  {
+   "id": 159,
+   "type": "message",
+   "date": "2016-02-27T21:03:00",
+   "date_unixtime": "1456617780",
+   "text": "practice moved to wednesday",
+   "from": "Alex Rivera"
+  },
+  {
+   "id": 160,
+   "type": "message",
+   "date": "2016-03-07T10:06:00",
+   "date_unixtime": "1457355960",
+   "text": "the venue is called The Ladder?? incredible",
+   "from": "Alex Rivera"
+  },
+  {
+   "id": 161,
+   "type": "message",
+   "date": "2016-03-11T20:51:00",
+   "date_unixtime": "1457740260",
+   "text": "practice moved to wednesday",
+   "from": "Alex Rivera"
+  },
+  {
+   "id": 162,
+   "type": "message",
+   "date": "2016-03-15T18:49:00",
+   "date_unixtime": "1458078540",
+   "text": "practice moved to wednesday",
+   "from": "Mario"
+  },
+  {
+   "id": 163,
+   "type": "message",
+   "date": "2016-03-19T14:04:00",
+   "date_unixtime": "1458407040",
+   "text": "I'm bringing the bad keyboard",
+   "from": "Mario"
+  },
+  {
+   "id": 164,
+   "type": "message",
+   "date": "2016-03-19T15:03:00",
+   "date_unixtime": "1458410580",
+   "text": "listen to this demo, 30 seconds, tell me the drums aren't perfect",
+   "from": "Alex Rivera"
+  },
+  {
+   "id": 165,
+   "type": "message",
+   "date": "2016-03-21T15:39:00",
+   "date_unixtime": "1458585540",
+   "text": "I'm running late, save me a soda",
+   "from": "Alex Rivera"
+  },
+  {
+   "id": 166,
+   "type": "message",
+   "date": "2016-03-26T09:48:00",
+   "date_unixtime": "1458996480",
+   "text": "practice moved to wednesday",
+   "from": "Alex Rivera"
+  },
+  {
+   "id": 167,
+   "type": "message",
+   "date": "2016-04-03T16:46:00",
+   "date_unixtime": "1459712760",
+   "text": "the bass line is stuck in my head",
+   "from": "Mario"
+  },
+  {
+   "id": 168,
+   "type": "message",
+   "date": "2016-04-05T15:52:00",
+   "date_unixtime": "1459882320",
+   "text": "new song idea: it's just one chord for 4 minutes",
+   "from": "Mario"
+  },
+  {
+   "id": 169,
+   "type": "message",
+   "date": "2016-04-09T22:14:00",
+   "date_unixtime": "1460250840",
+   "text": "listen to this demo, 30 seconds, tell me the drums aren't perfect",
+   "from": "Mario"
+  },
+  {
+   "id": 170,
    "type": "message",
    "date": "2016-04-10T22:14:00",
    "date_unixtime": "1460337240",
@@ -308,7 +1364,7 @@
    "from": "Mario"
   },
   {
-   "id": 39,
+   "id": 171,
    "type": "message",
    "date": "2016-04-10T22:16:00",
    "date_unixtime": "1460337360",
@@ -316,143 +1372,575 @@
    "from": "Alex Rivera"
   },
   {
-   "id": 40,
+   "id": 172,
    "type": "message",
-   "date": "2016-04-20T22:59:00",
-   "date_unixtime": "1461203940",
-   "text": "the bass line is stuck in my head",
+   "date": "2016-04-18T11:42:00",
+   "date_unixtime": "1460990520",
+   "text": "new song idea: it's just one chord for 4 minutes",
+   "from": "Mario"
+  },
+  {
+   "id": 173,
+   "type": "message",
+   "date": "2016-04-18T23:06:00",
+   "date_unixtime": "1461031560",
+   "text": "new song idea: it's just one chord for 4 minutes",
+   "from": "Mario"
+  },
+  {
+   "id": 174,
+   "type": "message",
+   "date": "2016-04-24T22:42:00",
+   "date_unixtime": "1461548520",
+   "text": "new song idea: it's just one chord for 4 minutes",
    "from": "Alex Rivera"
   },
   {
-   "id": 41,
+   "id": 175,
    "type": "message",
-   "date": "2016-05-24T11:38:00",
-   "date_unixtime": "1464100680",
-   "text": "listen to this demo, 30 seconds, tell me the drums aren't perfect",
-   "from": "Alex Rivera"
-  },
-  {
-   "id": 42,
-   "type": "message",
-   "date": "2016-05-27T13:30:00",
-   "date_unixtime": "1464366600",
-   "text": "the venue is called The Ladder?? incredible",
-   "from": "Mario"
-  },
-  {
-   "id": 43,
-   "type": "message",
-   "date": "2016-08-09T09:47:00",
-   "date_unixtime": "1470746820",
-   "text": "the venue is called The Ladder?? incredible",
-   "from": "Mario"
-  },
-  {
-   "id": 44,
-   "type": "message",
-   "date": "2016-08-12T19:17:00",
-   "date_unixtime": "1471040220",
-   "text": "practice moved to wednesday",
-   "from": "Alex Rivera"
-  },
-  {
-   "id": 45,
-   "type": "message",
-   "date": "2016-08-23T15:02:00",
-   "date_unixtime": "1471975320",
-   "text": "the venue is called The Ladder?? incredible",
-   "from": "Mario"
-  },
-  {
-   "id": 46,
-   "type": "message",
-   "date": "2016-10-04T12:53:00",
-   "date_unixtime": "1475596380",
-   "text": "listen to this demo, 30 seconds, tell me the drums aren't perfect",
-   "from": "Mario"
-  },
-  {
-   "id": 47,
-   "type": "message",
-   "date": "2016-10-08T17:46:00",
-   "date_unixtime": "1475959560",
-   "text": "listen to this demo, 30 seconds, tell me the drums aren't perfect",
-   "from": "Mario"
-  },
-  {
-   "id": 48,
-   "type": "message",
-   "date": "2016-11-12T12:27:00",
-   "date_unixtime": "1478964420",
-   "text": "the bass line is stuck in my head",
-   "from": "Mario"
-  },
-  {
-   "id": 49,
-   "type": "message",
-   "date": "2016-11-21T20:47:00",
-   "date_unixtime": "1479772020",
-   "text": "the bass line is stuck in my head",
-   "from": "Mario"
-  },
-  {
-   "id": 50,
-   "type": "message",
-   "date": "2017-01-13T18:09:00",
-   "date_unixtime": "1484341740",
+   "date": "2016-05-03T13:46:00",
+   "date_unixtime": "1462293960",
    "text": "I'm running late, save me a soda",
    "from": "Alex Rivera"
   },
   {
-   "id": 51,
+   "id": 176,
    "type": "message",
-   "date": "2017-03-02T23:16:00",
-   "date_unixtime": "1488507360",
+   "date": "2016-05-22T10:18:00",
+   "date_unixtime": "1463923080",
+   "text": "I'm running late, save me a soda",
+   "from": "Alex Rivera"
+  },
+  {
+   "id": 177,
+   "type": "message",
+   "date": "2016-05-22T14:08:00",
+   "date_unixtime": "1463936880",
+   "text": "listen to this demo, 30 seconds, tell me the drums aren't perfect",
+   "from": "Mario"
+  },
+  {
+   "id": 178,
+   "type": "message",
+   "date": "2016-05-23T13:08:00",
+   "date_unixtime": "1464019680",
+   "text": "listen to this demo, 30 seconds, tell me the drums aren't perfect",
+   "from": "Alex Rivera"
+  },
+  {
+   "id": 179,
+   "type": "message",
+   "date": "2016-05-25T12:13:00",
+   "date_unixtime": "1464189180",
+   "text": "listen to this demo, 30 seconds, tell me the drums aren't perfect",
+   "from": "Alex Rivera"
+  },
+  {
+   "id": 180,
+   "type": "message",
+   "date": "2016-06-01T20:09:00",
+   "date_unixtime": "1464822540",
+   "text": "the bass line is stuck in my head",
+   "from": "Alex Rivera"
+  },
+  {
+   "id": 181,
+   "type": "message",
+   "date": "2016-06-10T12:11:00",
+   "date_unixtime": "1465571460",
+   "text": "listen to this demo, 30 seconds, tell me the drums aren't perfect",
+   "from": "Mario"
+  },
+  {
+   "id": 182,
+   "type": "message",
+   "date": "2016-06-15T19:59:00",
+   "date_unixtime": "1466031540",
+   "text": "listen to this demo, 30 seconds, tell me the drums aren't perfect",
+   "from": "Mario"
+  },
+  {
+   "id": 183,
+   "type": "message",
+   "date": "2016-06-18T22:09:00",
+   "date_unixtime": "1466298540",
+   "text": "the bass line is stuck in my head",
+   "from": "Mario"
+  },
+  {
+   "id": 184,
+   "type": "message",
+   "date": "2016-06-25T18:18:00",
+   "date_unixtime": "1466889480",
+   "text": "practice moved to wednesday",
+   "from": "Alex Rivera"
+  },
+  {
+   "id": 185,
+   "type": "message",
+   "date": "2016-06-25T18:20:00",
+   "date_unixtime": "1466889600",
    "text": "practice moved to wednesday",
    "from": "Mario"
   },
   {
-   "id": 52,
+   "id": 186,
    "type": "message",
-   "date": "2017-03-11T15:54:00",
-   "date_unixtime": "1489258440",
+   "date": "2016-07-18T10:22:00",
+   "date_unixtime": "1468848120",
    "text": "I'm bringing the bad keyboard",
    "from": "Alex Rivera"
   },
   {
-   "id": 53,
+   "id": 187,
    "type": "message",
-   "date": "2017-03-22T20:25:00",
-   "date_unixtime": "1490225100",
+   "date": "2016-08-01T20:55:00",
+   "date_unixtime": "1470095700",
+   "text": "I'm running late, save me a soda",
+   "from": "Mario"
+  },
+  {
+   "id": 188,
+   "type": "message",
+   "date": "2016-08-03T23:12:00",
+   "date_unixtime": "1470276720",
    "text": "I'm running late, save me a soda",
    "from": "Alex Rivera"
   },
   {
-   "id": 54,
+   "id": 189,
    "type": "message",
-   "date": "2017-04-08T12:54:00",
-   "date_unixtime": "1491666840",
-   "text": "the venue is called The Ladder?? incredible",
+   "date": "2016-08-10T21:30:00",
+   "date_unixtime": "1470875400",
+   "text": "the bass line is stuck in my head",
    "from": "Mario"
   },
   {
-   "id": 55,
+   "id": 190,
    "type": "message",
-   "date": "2017-04-20T20:26:00",
-   "date_unixtime": "1492730760",
-   "text": "listen to this demo, 30 seconds, tell me the drums aren't perfect",
+   "date": "2016-08-26T21:01:00",
+   "date_unixtime": "1472256060",
+   "text": "the venue is called The Ladder?? incredible",
    "from": "Alex Rivera"
   },
   {
-   "id": 56,
+   "id": 191,
    "type": "message",
-   "date": "2017-05-04T09:10:00",
-   "date_unixtime": "1493899800",
+   "date": "2016-09-01T10:30:00",
+   "date_unixtime": "1472736600",
    "text": "practice moved to wednesday",
    "from": "Mario"
   },
   {
-   "id": 57,
+   "id": 192,
+   "type": "message",
+   "date": "2016-09-05T10:38:00",
+   "date_unixtime": "1473082680",
+   "text": "practice moved to wednesday",
+   "from": "Alex Rivera"
+  },
+  {
+   "id": 193,
+   "type": "message",
+   "date": "2016-09-06T11:41:00",
+   "date_unixtime": "1473172860",
+   "text": "I'm bringing the bad keyboard",
+   "from": "Mario"
+  },
+  {
+   "id": 194,
+   "type": "message",
+   "date": "2016-09-08T13:07:00",
+   "date_unixtime": "1473350820",
+   "text": "new song idea: it's just one chord for 4 minutes",
+   "from": "Alex Rivera"
+  },
+  {
+   "id": 195,
+   "type": "message",
+   "date": "2016-09-09T10:08:00",
+   "date_unixtime": "1473426480",
+   "text": "new song idea: it's just one chord for 4 minutes",
+   "from": "Alex Rivera"
+  },
+  {
+   "id": 196,
+   "type": "message",
+   "date": "2016-09-17T11:31:00",
+   "date_unixtime": "1474122660",
+   "text": "I'm running late, save me a soda",
+   "from": "Mario"
+  },
+  {
+   "id": 197,
+   "type": "message",
+   "date": "2016-10-06T17:57:00",
+   "date_unixtime": "1475787420",
+   "text": "I'm bringing the bad keyboard",
+   "from": "Alex Rivera"
+  },
+  {
+   "id": 198,
+   "type": "message",
+   "date": "2016-10-12T10:52:00",
+   "date_unixtime": "1476280320",
+   "text": "new song idea: it's just one chord for 4 minutes",
+   "from": "Mario"
+  },
+  {
+   "id": 199,
+   "type": "message",
+   "date": "2016-10-13T12:06:00",
+   "date_unixtime": "1476371160",
+   "text": "I'm bringing the bad keyboard",
+   "from": "Alex Rivera"
+  },
+  {
+   "id": 200,
+   "type": "message",
+   "date": "2016-10-13T15:15:00",
+   "date_unixtime": "1476382500",
+   "text": "the bass line is stuck in my head",
+   "from": "Alex Rivera"
+  },
+  {
+   "id": 201,
+   "type": "message",
+   "date": "2016-10-16T12:34:00",
+   "date_unixtime": "1476632040",
+   "text": "the venue is called The Ladder?? incredible",
+   "from": "Mario"
+  },
+  {
+   "id": 202,
+   "type": "message",
+   "date": "2016-10-18T11:21:00",
+   "date_unixtime": "1476800460",
+   "text": "new song idea: it's just one chord for 4 minutes",
+   "from": "Mario"
+  },
+  {
+   "id": 203,
+   "type": "message",
+   "date": "2016-10-20T12:57:00",
+   "date_unixtime": "1476979020",
+   "text": "new song idea: it's just one chord for 4 minutes",
+   "from": "Alex Rivera"
+  },
+  {
+   "id": 204,
+   "type": "message",
+   "date": "2016-10-22T10:11:00",
+   "date_unixtime": "1477141860",
+   "text": "new song idea: it's just one chord for 4 minutes",
+   "from": "Alex Rivera"
+  },
+  {
+   "id": 205,
+   "type": "message",
+   "date": "2016-10-25T10:39:00",
+   "date_unixtime": "1477402740",
+   "text": "new song idea: it's just one chord for 4 minutes",
+   "from": "Alex Rivera"
+  },
+  {
+   "id": 206,
+   "type": "message",
+   "date": "2016-11-11T17:07:00",
+   "date_unixtime": "1478894820",
+   "text": "listen to this demo, 30 seconds, tell me the drums aren't perfect",
+   "from": "Alex Rivera"
+  },
+  {
+   "id": 207,
+   "type": "message",
+   "date": "2016-11-17T17:57:00",
+   "date_unixtime": "1479416220",
+   "text": "I'm running late, save me a soda",
+   "from": "Mario"
+  },
+  {
+   "id": 208,
+   "type": "message",
+   "date": "2016-11-21T18:19:00",
+   "date_unixtime": "1479763140",
+   "text": "the venue is called The Ladder?? incredible",
+   "from": "Mario"
+  },
+  {
+   "id": 209,
+   "type": "message",
+   "date": "2016-11-23T15:01:00",
+   "date_unixtime": "1479924060",
+   "text": "I'm running late, save me a soda",
+   "from": "Alex Rivera"
+  },
+  {
+   "id": 210,
+   "type": "message",
+   "date": "2016-12-03T18:07:00",
+   "date_unixtime": "1480799220",
+   "text": "I'm bringing the bad keyboard",
+   "from": "Alex Rivera"
+  },
+  {
+   "id": 211,
+   "type": "message",
+   "date": "2016-12-03T19:17:00",
+   "date_unixtime": "1480803420",
+   "text": "the venue is called The Ladder?? incredible",
+   "from": "Mario"
+  },
+  {
+   "id": 212,
+   "type": "message",
+   "date": "2016-12-06T16:25:00",
+   "date_unixtime": "1481052300",
+   "text": "the bass line is stuck in my head",
+   "from": "Alex Rivera"
+  },
+  {
+   "id": 213,
+   "type": "message",
+   "date": "2016-12-08T18:34:00",
+   "date_unixtime": "1481232840",
+   "text": "I'm bringing the bad keyboard",
+   "from": "Alex Rivera"
+  },
+  {
+   "id": 214,
+   "type": "message",
+   "date": "2016-12-10T17:32:00",
+   "date_unixtime": "1481401920",
+   "text": "the bass line is stuck in my head",
+   "from": "Alex Rivera"
+  },
+  {
+   "id": 215,
+   "type": "message",
+   "date": "2016-12-15T21:34:00",
+   "date_unixtime": "1481848440",
+   "text": "listen to this demo, 30 seconds, tell me the drums aren't perfect",
+   "from": "Alex Rivera"
+  },
+  {
+   "id": 216,
+   "type": "message",
+   "date": "2016-12-24T09:24:00",
+   "date_unixtime": "1482582240",
+   "text": "the venue is called The Ladder?? incredible",
+   "from": "Alex Rivera"
+  },
+  {
+   "id": 217,
+   "type": "message",
+   "date": "2017-01-05T21:26:00",
+   "date_unixtime": "1483662360",
+   "text": "practice moved to wednesday",
+   "from": "Mario"
+  },
+  {
+   "id": 218,
+   "type": "message",
+   "date": "2017-01-09T13:15:00",
+   "date_unixtime": "1483978500",
+   "text": "the venue is called The Ladder?? incredible",
+   "from": "Mario"
+  },
+  {
+   "id": 219,
+   "type": "message",
+   "date": "2017-01-20T22:56:00",
+   "date_unixtime": "1484963760",
+   "text": "the bass line is stuck in my head",
+   "from": "Mario"
+  },
+  {
+   "id": 220,
+   "type": "message",
+   "date": "2017-01-21T22:09:00",
+   "date_unixtime": "1485047340",
+   "text": "I'm running late, save me a soda",
+   "from": "Alex Rivera"
+  },
+  {
+   "id": 221,
+   "type": "message",
+   "date": "2017-01-26T23:52:00",
+   "date_unixtime": "1485485520",
+   "text": "the bass line is stuck in my head",
+   "from": "Mario"
+  },
+  {
+   "id": 222,
+   "type": "message",
+   "date": "2017-02-01T09:03:00",
+   "date_unixtime": "1485950580",
+   "text": "I'm bringing the bad keyboard",
+   "from": "Mario"
+  },
+  {
+   "id": 223,
+   "type": "message",
+   "date": "2017-02-02T10:18:00",
+   "date_unixtime": "1486041480",
+   "text": "the venue is called The Ladder?? incredible",
+   "from": "Alex Rivera"
+  },
+  {
+   "id": 224,
+   "type": "message",
+   "date": "2017-02-08T09:14:00",
+   "date_unixtime": "1486556040",
+   "text": "listen to this demo, 30 seconds, tell me the drums aren't perfect",
+   "from": "Mario"
+  },
+  {
+   "id": 225,
+   "type": "message",
+   "date": "2017-02-09T23:32:00",
+   "date_unixtime": "1486693920",
+   "text": "I'm running late, save me a soda",
+   "from": "Alex Rivera"
+  },
+  {
+   "id": 226,
+   "type": "message",
+   "date": "2017-02-11T14:38:00",
+   "date_unixtime": "1486834680",
+   "text": "new song idea: it's just one chord for 4 minutes",
+   "from": "Alex Rivera"
+  },
+  {
+   "id": 227,
+   "type": "message",
+   "date": "2017-02-12T14:52:00",
+   "date_unixtime": "1486921920",
+   "text": "the venue is called The Ladder?? incredible",
+   "from": "Alex Rivera"
+  },
+  {
+   "id": 228,
+   "type": "message",
+   "date": "2017-02-16T18:36:00",
+   "date_unixtime": "1487280960",
+   "text": "the venue is called The Ladder?? incredible",
+   "from": "Alex Rivera"
+  },
+  {
+   "id": 229,
+   "type": "message",
+   "date": "2017-02-19T19:27:00",
+   "date_unixtime": "1487543220",
+   "text": "I'm running late, save me a soda",
+   "from": "Alex Rivera"
+  },
+  {
+   "id": 230,
+   "type": "message",
+   "date": "2017-03-03T09:54:00",
+   "date_unixtime": "1488545640",
+   "text": "practice moved to wednesday",
+   "from": "Mario"
+  },
+  {
+   "id": 231,
+   "type": "message",
+   "date": "2017-03-11T17:15:00",
+   "date_unixtime": "1489263300",
+   "text": "practice moved to wednesday",
+   "from": "Alex Rivera"
+  },
+  {
+   "id": 232,
+   "type": "message",
+   "date": "2017-03-15T10:33:00",
+   "date_unixtime": "1489584780",
+   "text": "practice moved to wednesday",
+   "from": "Alex Rivera"
+  },
+  {
+   "id": 233,
+   "type": "message",
+   "date": "2017-03-15T21:45:00",
+   "date_unixtime": "1489625100",
+   "text": "listen to this demo, 30 seconds, tell me the drums aren't perfect",
+   "from": "Alex Rivera"
+  },
+  {
+   "id": 234,
+   "type": "message",
+   "date": "2017-03-19T18:58:00",
+   "date_unixtime": "1489960680",
+   "text": "practice moved to wednesday",
+   "from": "Mario"
+  },
+  {
+   "id": 235,
+   "type": "message",
+   "date": "2017-03-21T11:39:00",
+   "date_unixtime": "1490107140",
+   "text": "practice moved to wednesday",
+   "from": "Mario"
+  },
+  {
+   "id": 236,
+   "type": "message",
+   "date": "2017-04-02T10:31:00",
+   "date_unixtime": "1491139860",
+   "text": "I'm running late, save me a soda",
+   "from": "Mario"
+  },
+  {
+   "id": 237,
+   "type": "message",
+   "date": "2017-04-19T13:28:00",
+   "date_unixtime": "1492619280",
+   "text": "new song idea: it's just one chord for 4 minutes",
+   "from": "Alex Rivera"
+  },
+  {
+   "id": 238,
+   "type": "message",
+   "date": "2017-04-20T23:21:00",
+   "date_unixtime": "1492741260",
+   "text": "the venue is called The Ladder?? incredible",
+   "from": "Mario"
+  },
+  {
+   "id": 239,
+   "type": "message",
+   "date": "2017-04-21T20:41:00",
+   "date_unixtime": "1492818060",
+   "text": "I'm running late, save me a soda",
+   "from": "Mario"
+  },
+  {
+   "id": 240,
+   "type": "message",
+   "date": "2017-05-01T21:05:00",
+   "date_unixtime": "1493683500",
+   "text": "listen to this demo, 30 seconds, tell me the drums aren't perfect",
+   "from": "Mario"
+  },
+  {
+   "id": 241,
+   "type": "message",
+   "date": "2017-05-11T11:32:00",
+   "date_unixtime": "1494513120",
+   "text": "listen to this demo, 30 seconds, tell me the drums aren't perfect",
+   "from": "Mario"
+  },
+  {
+   "id": 242,
+   "type": "message",
+   "date": "2017-05-15T10:35:00",
+   "date_unixtime": "1494855300",
+   "text": "I'm running late, save me a soda",
+   "from": "Alex Rivera"
+  },
+  {
+   "id": 243,
    "type": "message",
    "date": "2017-05-22T19:40:00",
    "date_unixtime": "1495492800",
@@ -460,7 +1948,7 @@
    "from": "Mario"
   },
   {
-   "id": 58,
+   "id": 244,
    "type": "message",
    "date": "2017-05-22T19:55:00",
    "date_unixtime": "1495493700",
@@ -468,399 +1956,1207 @@
    "from": "Alex Rivera"
   },
   {
-   "id": 59,
+   "id": 245,
    "type": "message",
-   "date": "2017-07-18T13:07:00",
-   "date_unixtime": "1500394020",
-   "text": "practice moved to wednesday",
-   "from": "Mario"
-  },
-  {
-   "id": 60,
-   "type": "message",
-   "date": "2017-08-13T20:18:00",
-   "date_unixtime": "1502666280",
-   "text": "I'm running late, save me a soda",
-   "from": "Mario"
-  },
-  {
-   "id": 61,
-   "type": "message",
-   "date": "2017-08-14T22:01:00",
-   "date_unixtime": "1502758860",
-   "text": "I'm bringing the bad keyboard",
+   "date": "2017-05-23T22:37:00",
+   "date_unixtime": "1495589820",
+   "text": "the venue is called The Ladder?? incredible",
    "from": "Alex Rivera"
   },
   {
-   "id": 62,
+   "id": 246,
    "type": "message",
-   "date": "2017-09-03T16:38:00",
-   "date_unixtime": "1504467480",
-   "text": "practice moved to wednesday",
+   "date": "2017-05-23T23:16:00",
+   "date_unixtime": "1495592160",
+   "text": "I'm bringing the bad keyboard",
    "from": "Mario"
   },
   {
-   "id": 63,
+   "id": 247,
    "type": "message",
-   "date": "2017-09-13T14:51:00",
-   "date_unixtime": "1505325060",
-   "text": "the bass line is stuck in my head",
-   "from": "Mario"
+   "date": "2017-05-24T16:24:00",
+   "date_unixtime": "1495653840",
+   "text": "listen to this demo, 30 seconds, tell me the drums aren't perfect",
+   "from": "Alex Rivera"
   },
   {
-   "id": 64,
+   "id": 248,
    "type": "message",
-   "date": "2017-10-11T12:06:00",
-   "date_unixtime": "1507734360",
-   "text": "the bass line is stuck in my head",
-   "from": "Mario"
+   "date": "2017-05-25T16:02:00",
+   "date_unixtime": "1495738920",
+   "text": "I'm running late, save me a soda",
+   "from": "Alex Rivera"
   },
   {
-   "id": 65,
+   "id": 249,
    "type": "message",
-   "date": "2017-11-13T16:45:00",
-   "date_unixtime": "1510602300",
+   "date": "2017-06-08T23:31:00",
+   "date_unixtime": "1496975460",
+   "text": "new song idea: it's just one chord for 4 minutes",
+   "from": "Alex Rivera"
+  },
+  {
+   "id": 250,
+   "type": "message",
+   "date": "2017-06-09T18:00:00",
+   "date_unixtime": "1497042000",
    "text": "new song idea: it's just one chord for 4 minutes",
    "from": "Mario"
   },
   {
-   "id": 66,
+   "id": 251,
    "type": "message",
-   "date": "2017-11-25T11:07:00",
-   "date_unixtime": "1511618820",
+   "date": "2017-06-14T20:18:00",
+   "date_unixtime": "1497482280",
+   "text": "the bass line is stuck in my head",
+   "from": "Alex Rivera"
+  },
+  {
+   "id": 252,
+   "type": "message",
+   "date": "2017-07-20T16:15:00",
+   "date_unixtime": "1500578100",
    "text": "I'm bringing the bad keyboard",
    "from": "Alex Rivera"
   },
   {
-   "id": 67,
+   "id": 253,
    "type": "message",
-   "date": "2018-01-09T14:36:00",
-   "date_unixtime": "1515519360",
+   "date": "2017-07-27T17:29:00",
+   "date_unixtime": "1501187340",
+   "text": "I'm running late, save me a soda",
+   "from": "Alex Rivera"
+  },
+  {
+   "id": 254,
+   "type": "message",
+   "date": "2017-08-06T23:31:00",
+   "date_unixtime": "1502073060",
+   "text": "listen to this demo, 30 seconds, tell me the drums aren't perfect",
+   "from": "Alex Rivera"
+  },
+  {
+   "id": 255,
+   "type": "message",
+   "date": "2017-08-09T15:23:00",
+   "date_unixtime": "1502302980",
    "text": "listen to this demo, 30 seconds, tell me the drums aren't perfect",
    "from": "Mario"
   },
   {
-   "id": 68,
+   "id": 256,
    "type": "message",
-   "date": "2018-02-12T21:43:00",
-   "date_unixtime": "1518482580",
-   "text": "the venue is called The Ladder?? incredible",
-   "from": "Mario"
+   "date": "2017-08-20T15:40:00",
+   "date_unixtime": "1503254400",
+   "text": "I'm bringing the bad keyboard",
+   "from": "Alex Rivera"
   },
   {
-   "id": 69,
+   "id": 257,
    "type": "message",
-   "date": "2018-03-20T14:09:00",
-   "date_unixtime": "1521565740",
+   "date": "2017-08-21T15:38:00",
+   "date_unixtime": "1503340680",
    "text": "I'm running late, save me a soda",
    "from": "Alex Rivera"
   },
   {
-   "id": 70,
+   "id": 258,
    "type": "message",
-   "date": "2018-06-04T20:46:00",
-   "date_unixtime": "1528155960",
-   "text": "practice moved to wednesday",
-   "from": "Mario"
-  },
-  {
-   "id": 71,
-   "type": "message",
-   "date": "2018-07-06T14:17:00",
-   "date_unixtime": "1530897420",
-   "text": "practice moved to wednesday",
-   "from": "Alex Rivera"
-  },
-  {
-   "id": 72,
-   "type": "message",
-   "date": "2018-07-10T16:10:00",
-   "date_unixtime": "1531249800",
-   "text": "practice moved to wednesday",
-   "from": "Alex Rivera"
-  },
-  {
-   "id": 73,
-   "type": "message",
-   "date": "2018-08-19T19:36:00",
-   "date_unixtime": "1534718160",
-   "text": "new song idea: it's just one chord for 4 minutes",
-   "from": "Alex Rivera"
-  },
-  {
-   "id": 74,
-   "type": "message",
-   "date": "2018-09-16T10:23:00",
-   "date_unixtime": "1537104180",
-   "text": "I'm bringing the bad keyboard",
-   "from": "Alex Rivera"
-  },
-  {
-   "id": 75,
-   "type": "message",
-   "date": "2018-10-04T09:32:00",
-   "date_unixtime": "1538656320",
-   "text": "practice moved to wednesday",
-   "from": "Mario"
-  },
-  {
-   "id": 76,
-   "type": "message",
-   "date": "2018-10-09T11:47:00",
-   "date_unixtime": "1539096420",
-   "text": "the bass line is stuck in my head",
-   "from": "Alex Rivera"
-  },
-  {
-   "id": 77,
-   "type": "message",
-   "date": "2018-10-24T11:11:00",
-   "date_unixtime": "1540390260",
-   "text": "practice moved to wednesday",
-   "from": "Mario"
-  },
-  {
-   "id": 78,
-   "type": "message",
-   "date": "2018-11-18T10:43:00",
-   "date_unixtime": "1542548580",
-   "text": "the venue is called The Ladder?? incredible",
-   "from": "Alex Rivera"
-  },
-  {
-   "id": 79,
-   "type": "message",
-   "date": "2018-12-11T21:16:00",
-   "date_unixtime": "1544573760",
+   "date": "2017-09-09T12:19:00",
+   "date_unixtime": "1504970340",
    "text": "new song idea: it's just one chord for 4 minutes",
    "from": "Mario"
   },
   {
-   "id": 80,
+   "id": 259,
    "type": "message",
-   "date": "2019-01-17T13:43:00",
-   "date_unixtime": "1547743380",
-   "text": "I'm bringing the bad keyboard",
+   "date": "2017-09-13T15:52:00",
+   "date_unixtime": "1505328720",
+   "text": "I'm running late, save me a soda",
    "from": "Alex Rivera"
   },
   {
-   "id": 81,
+   "id": 260,
    "type": "message",
-   "date": "2019-02-11T23:25:00",
-   "date_unixtime": "1549938300",
-   "text": "practice moved to wednesday",
-   "from": "Alex Rivera"
-  },
-  {
-   "id": 82,
-   "type": "message",
-   "date": "2019-03-16T13:23:00",
-   "date_unixtime": "1552753380",
+   "date": "2017-09-17T18:00:00",
+   "date_unixtime": "1505682000",
    "text": "listen to this demo, 30 seconds, tell me the drums aren't perfect",
    "from": "Mario"
   },
   {
-   "id": 83,
+   "id": 261,
    "type": "message",
-   "date": "2019-03-16T18:25:00",
-   "date_unixtime": "1552771500",
+   "date": "2017-09-20T20:59:00",
+   "date_unixtime": "1505951940",
+   "text": "the bass line is stuck in my head",
+   "from": "Mario"
+  },
+  {
+   "id": 262,
+   "type": "message",
+   "date": "2017-09-25T11:29:00",
+   "date_unixtime": "1506349740",
    "text": "I'm bringing the bad keyboard",
-   "from": "Mario"
-  },
-  {
-   "id": 84,
-   "type": "message",
-   "date": "2019-03-20T15:26:00",
-   "date_unixtime": "1553106360",
-   "text": "I'm running late, save me a soda",
-   "from": "Mario"
-  },
-  {
-   "id": 85,
-   "type": "message",
-   "date": "2019-03-23T18:15:00",
-   "date_unixtime": "1553375700",
-   "text": "I'm running late, save me a soda",
-   "from": "Mario"
-  },
-  {
-   "id": 86,
-   "type": "message",
-   "date": "2019-03-27T10:10:00",
-   "date_unixtime": "1553692200",
-   "text": "the bass line is stuck in my head",
-   "from": "Mario"
-  },
-  {
-   "id": 87,
-   "type": "message",
-   "date": "2019-04-01T22:59:00",
-   "date_unixtime": "1554170340",
-   "text": "I'm running late, save me a soda",
    "from": "Alex Rivera"
   },
   {
-   "id": 88,
+   "id": 263,
    "type": "message",
-   "date": "2019-04-20T12:51:00",
-   "date_unixtime": "1555775460",
-   "text": "the bass line is stuck in my head",
-   "from": "Mario"
-  },
-  {
-   "id": 89,
-   "type": "message",
-   "date": "2019-05-20T13:28:00",
-   "date_unixtime": "1558369680",
-   "text": "practice moved to wednesday",
-   "from": "Alex Rivera"
-  },
-  {
-   "id": 90,
-   "type": "message",
-   "date": "2019-06-19T19:25:00",
-   "date_unixtime": "1560983100",
-   "text": "practice moved to wednesday",
-   "from": "Alex Rivera"
-  },
-  {
-   "id": 91,
-   "type": "message",
-   "date": "2019-06-21T09:39:00",
-   "date_unixtime": "1561120740",
-   "text": "new song idea: it's just one chord for 4 minutes",
-   "from": "Alex Rivera"
-  },
-  {
-   "id": 92,
-   "type": "message",
-   "date": "2019-07-13T19:01:00",
-   "date_unixtime": "1563055260",
-   "text": "the bass line is stuck in my head",
-   "from": "Alex Rivera"
-  },
-  {
-   "id": 93,
-   "type": "message",
-   "date": "2019-08-04T11:28:00",
-   "date_unixtime": "1564928880",
-   "text": "new song idea: it's just one chord for 4 minutes",
-   "from": "Mario"
-  },
-  {
-   "id": 94,
-   "type": "message",
-   "date": "2019-09-14T16:24:00",
-   "date_unixtime": "1568489040",
+   "date": "2017-10-02T21:31:00",
+   "date_unixtime": "1506990660",
    "text": "listen to this demo, 30 seconds, tell me the drums aren't perfect",
    "from": "Mario"
   },
   {
-   "id": 95,
+   "id": 264,
    "type": "message",
-   "date": "2019-09-24T10:04:00",
-   "date_unixtime": "1569330240",
+   "date": "2017-10-05T23:27:00",
+   "date_unixtime": "1507256820",
+   "text": "listen to this demo, 30 seconds, tell me the drums aren't perfect",
+   "from": "Alex Rivera"
+  },
+  {
+   "id": 265,
+   "type": "message",
+   "date": "2017-10-11T20:23:00",
+   "date_unixtime": "1507764180",
    "text": "listen to this demo, 30 seconds, tell me the drums aren't perfect",
    "from": "Mario"
   },
   {
-   "id": 96,
+   "id": 266,
    "type": "message",
-   "date": "2019-10-06T19:28:00",
-   "date_unixtime": "1570400880",
-   "text": "new song idea: it's just one chord for 4 minutes",
+   "date": "2017-10-11T21:18:00",
+   "date_unixtime": "1507767480",
+   "text": "the bass line is stuck in my head",
+   "from": "Mario"
+  },
+  {
+   "id": 267,
+   "type": "message",
+   "date": "2017-10-12T16:27:00",
+   "date_unixtime": "1507836420",
+   "text": "practice moved to wednesday",
    "from": "Alex Rivera"
   },
   {
-   "id": 97,
+   "id": 268,
    "type": "message",
-   "date": "2019-10-13T14:33:00",
-   "date_unixtime": "1570987980",
-   "text": "I'm bringing the bad keyboard",
-   "from": "Mario"
-  },
-  {
-   "id": 98,
-   "type": "message",
-   "date": "2019-10-26T23:32:00",
-   "date_unixtime": "1572143520",
-   "text": "I'm bringing the bad keyboard",
-   "from": "Mario"
-  },
-  {
-   "id": 99,
-   "type": "message",
-   "date": "2019-11-01T12:57:00",
-   "date_unixtime": "1572623820",
-   "text": "the venue is called The Ladder?? incredible",
-   "from": "Alex Rivera"
-  },
-  {
-   "id": 100,
-   "type": "message",
-   "date": "2019-11-10T12:56:00",
-   "date_unixtime": "1573401360",
-   "text": "I'm running late, save me a soda",
-   "from": "Mario"
-  },
-  {
-   "id": 101,
-   "type": "message",
-   "date": "2019-11-22T20:08:00",
-   "date_unixtime": "1574464080",
+   "date": "2017-10-16T14:23:00",
+   "date_unixtime": "1508174580",
    "text": "the bass line is stuck in my head",
    "from": "Alex Rivera"
   },
   {
-   "id": 102,
+   "id": 269,
    "type": "message",
-   "date": "2020-01-12T22:56:00",
-   "date_unixtime": "1578880560",
-   "text": "I'm running late, save me a soda",
-   "from": "Mario"
-  },
-  {
-   "id": 103,
-   "type": "message",
-   "date": "2020-01-23T13:18:00",
-   "date_unixtime": "1579796280",
-   "text": "I'm running late, save me a soda",
-   "from": "Mario"
-  },
-  {
-   "id": 104,
-   "type": "message",
-   "date": "2020-01-25T11:37:00",
-   "date_unixtime": "1579963020",
+   "date": "2017-10-24T10:29:00",
+   "date_unixtime": "1508851740",
    "text": "I'm bringing the bad keyboard",
    "from": "Mario"
   },
   {
-   "id": 105,
+   "id": 270,
    "type": "message",
-   "date": "2020-01-26T18:28:00",
-   "date_unixtime": "1580074080",
+   "date": "2017-11-17T09:11:00",
+   "date_unixtime": "1510920660",
    "text": "practice moved to wednesday",
    "from": "Mario"
   },
   {
-   "id": 106,
+   "id": 271,
    "type": "message",
-   "date": "2020-02-04T11:22:00",
-   "date_unixtime": "1580826120",
+   "date": "2017-11-26T21:16:00",
+   "date_unixtime": "1511741760",
+   "text": "I'm running late, save me a soda",
+   "from": "Alex Rivera"
+  },
+  {
+   "id": 272,
+   "type": "message",
+   "date": "2017-12-03T15:30:00",
+   "date_unixtime": "1512325800",
+   "text": "I'm running late, save me a soda",
+   "from": "Mario"
+  },
+  {
+   "id": 273,
+   "type": "message",
+   "date": "2017-12-05T18:25:00",
+   "date_unixtime": "1512509100",
+   "text": "new song idea: it's just one chord for 4 minutes",
+   "from": "Alex Rivera"
+  },
+  {
+   "id": 274,
+   "type": "message",
+   "date": "2017-12-10T15:52:00",
+   "date_unixtime": "1512931920",
+   "text": "I'm running late, save me a soda",
+   "from": "Mario"
+  },
+  {
+   "id": 275,
+   "type": "message",
+   "date": "2017-12-11T18:12:00",
+   "date_unixtime": "1513026720",
+   "text": "I'm running late, save me a soda",
+   "from": "Mario"
+  },
+  {
+   "id": 276,
+   "type": "message",
+   "date": "2017-12-19T13:10:00",
+   "date_unixtime": "1513699800",
+   "text": "new song idea: it's just one chord for 4 minutes",
+   "from": "Alex Rivera"
+  },
+  {
+   "id": 277,
+   "type": "message",
+   "date": "2017-12-27T18:48:00",
+   "date_unixtime": "1514411280",
+   "text": "practice moved to wednesday",
+   "from": "Mario"
+  },
+  {
+   "id": 278,
+   "type": "message",
+   "date": "2018-01-05T13:42:00",
+   "date_unixtime": "1515170520",
+   "text": "new song idea: it's just one chord for 4 minutes",
+   "from": "Alex Rivera"
+  },
+  {
+   "id": 279,
+   "type": "message",
+   "date": "2018-01-10T10:32:00",
+   "date_unixtime": "1515591120",
+   "text": "the bass line is stuck in my head",
+   "from": "Mario"
+  },
+  {
+   "id": 280,
+   "type": "message",
+   "date": "2018-01-13T20:24:00",
+   "date_unixtime": "1515885840",
+   "text": "the venue is called The Ladder?? incredible",
+   "from": "Mario"
+  },
+  {
+   "id": 281,
+   "type": "message",
+   "date": "2018-01-18T22:23:00",
+   "date_unixtime": "1516324980",
+   "text": "listen to this demo, 30 seconds, tell me the drums aren't perfect",
+   "from": "Mario"
+  },
+  {
+   "id": 282,
+   "type": "message",
+   "date": "2018-01-19T20:37:00",
+   "date_unixtime": "1516405020",
+   "text": "the bass line is stuck in my head",
+   "from": "Mario"
+  },
+  {
+   "id": 283,
+   "type": "message",
+   "date": "2018-01-21T23:42:00",
+   "date_unixtime": "1516588920",
+   "text": "listen to this demo, 30 seconds, tell me the drums aren't perfect",
+   "from": "Mario"
+  },
+  {
+   "id": 284,
+   "type": "message",
+   "date": "2018-01-26T20:12:00",
+   "date_unixtime": "1517008320",
+   "text": "I'm bringing the bad keyboard",
+   "from": "Alex Rivera"
+  },
+  {
+   "id": 285,
+   "type": "message",
+   "date": "2018-01-27T21:09:00",
+   "date_unixtime": "1517098140",
+   "text": "I'm bringing the bad keyboard",
+   "from": "Mario"
+  },
+  {
+   "id": 286,
+   "type": "message",
+   "date": "2018-02-15T23:17:00",
+   "date_unixtime": "1518747420",
+   "text": "listen to this demo, 30 seconds, tell me the drums aren't perfect",
+   "from": "Alex Rivera"
+  },
+  {
+   "id": 287,
+   "type": "message",
+   "date": "2018-03-06T21:26:00",
+   "date_unixtime": "1520382360",
+   "text": "listen to this demo, 30 seconds, tell me the drums aren't perfect",
+   "from": "Alex Rivera"
+  },
+  {
+   "id": 288,
+   "type": "message",
+   "date": "2018-03-20T21:04:00",
+   "date_unixtime": "1521590640",
+   "text": "the bass line is stuck in my head",
+   "from": "Mario"
+  },
+  {
+   "id": 289,
+   "type": "message",
+   "date": "2018-03-22T16:36:00",
+   "date_unixtime": "1521747360",
+   "text": "I'm bringing the bad keyboard",
+   "from": "Alex Rivera"
+  },
+  {
+   "id": 290,
+   "type": "message",
+   "date": "2018-04-02T17:27:00",
+   "date_unixtime": "1522700820",
+   "text": "the bass line is stuck in my head",
+   "from": "Alex Rivera"
+  },
+  {
+   "id": 291,
+   "type": "message",
+   "date": "2018-04-15T18:59:00",
+   "date_unixtime": "1523829540",
+   "text": "listen to this demo, 30 seconds, tell me the drums aren't perfect",
+   "from": "Alex Rivera"
+  },
+  {
+   "id": 292,
+   "type": "message",
+   "date": "2018-04-19T09:17:00",
+   "date_unixtime": "1524140220",
+   "text": "practice moved to wednesday",
+   "from": "Mario"
+  },
+  {
+   "id": 293,
+   "type": "message",
+   "date": "2018-04-22T18:49:00",
+   "date_unixtime": "1524433740",
+   "text": "the bass line is stuck in my head",
+   "from": "Mario"
+  },
+  {
+   "id": 294,
+   "type": "message",
+   "date": "2018-04-23T11:29:00",
+   "date_unixtime": "1524493740",
+   "text": "I'm running late, save me a soda",
+   "from": "Mario"
+  },
+  {
+   "id": 295,
+   "type": "message",
+   "date": "2018-04-26T17:27:00",
+   "date_unixtime": "1524774420",
+   "text": "I'm running late, save me a soda",
+   "from": "Mario"
+  },
+  {
+   "id": 296,
+   "type": "message",
+   "date": "2018-05-02T22:37:00",
+   "date_unixtime": "1525311420",
+   "text": "the bass line is stuck in my head",
+   "from": "Alex Rivera"
+  },
+  {
+   "id": 297,
+   "type": "message",
+   "date": "2018-05-22T19:08:00",
+   "date_unixtime": "1527026880",
+   "text": "listen to this demo, 30 seconds, tell me the drums aren't perfect",
+   "from": "Alex Rivera"
+  },
+  {
+   "id": 298,
+   "type": "message",
+   "date": "2018-05-24T17:21:00",
+   "date_unixtime": "1527193260",
+   "text": "I'm running late, save me a soda",
+   "from": "Mario"
+  },
+  {
+   "id": 299,
+   "type": "message",
+   "date": "2018-06-03T14:33:00",
+   "date_unixtime": "1528047180",
+   "text": "the venue is called The Ladder?? incredible",
+   "from": "Mario"
+  },
+  {
+   "id": 300,
+   "type": "message",
+   "date": "2018-06-19T21:58:00",
+   "date_unixtime": "1529456280",
+   "text": "practice moved to wednesday",
+   "from": "Mario"
+  },
+  {
+   "id": 301,
+   "type": "message",
+   "date": "2018-07-02T21:53:00",
+   "date_unixtime": "1530579180",
+   "text": "I'm bringing the bad keyboard",
+   "from": "Mario"
+  },
+  {
+   "id": 302,
+   "type": "message",
+   "date": "2018-07-07T16:45:00",
+   "date_unixtime": "1530992700",
+   "text": "listen to this demo, 30 seconds, tell me the drums aren't perfect",
+   "from": "Alex Rivera"
+  },
+  {
+   "id": 303,
+   "type": "message",
+   "date": "2018-07-23T20:27:00",
+   "date_unixtime": "1532388420",
+   "text": "new song idea: it's just one chord for 4 minutes",
+   "from": "Mario"
+  },
+  {
+   "id": 304,
+   "type": "message",
+   "date": "2018-08-03T23:38:00",
+   "date_unixtime": "1533350280",
+   "text": "practice moved to wednesday",
+   "from": "Alex Rivera"
+  },
+  {
+   "id": 305,
+   "type": "message",
+   "date": "2018-08-11T22:52:00",
+   "date_unixtime": "1534038720",
+   "text": "I'm bringing the bad keyboard",
+   "from": "Alex Rivera"
+  },
+  {
+   "id": 306,
+   "type": "message",
+   "date": "2018-08-18T20:31:00",
+   "date_unixtime": "1534635060",
+   "text": "practice moved to wednesday",
+   "from": "Mario"
+  },
+  {
+   "id": 307,
+   "type": "message",
+   "date": "2018-08-27T16:42:00",
+   "date_unixtime": "1535398920",
+   "text": "the venue is called The Ladder?? incredible",
+   "from": "Mario"
+  },
+  {
+   "id": 308,
+   "type": "message",
+   "date": "2018-09-01T16:51:00",
+   "date_unixtime": "1535831460",
+   "text": "I'm running late, save me a soda",
+   "from": "Mario"
+  },
+  {
+   "id": 309,
+   "type": "message",
+   "date": "2018-09-02T17:03:00",
+   "date_unixtime": "1535918580",
+   "text": "practice moved to wednesday",
+   "from": "Mario"
+  },
+  {
+   "id": 310,
+   "type": "message",
+   "date": "2018-09-03T15:04:00",
+   "date_unixtime": "1535997840",
+   "text": "the venue is called The Ladder?? incredible",
+   "from": "Mario"
+  },
+  {
+   "id": 311,
+   "type": "message",
+   "date": "2018-09-04T21:13:00",
+   "date_unixtime": "1536106380",
+   "text": "I'm running late, save me a soda",
+   "from": "Mario"
+  },
+  {
+   "id": 312,
+   "type": "message",
+   "date": "2018-09-07T19:22:00",
+   "date_unixtime": "1536358920",
+   "text": "I'm running late, save me a soda",
+   "from": "Mario"
+  },
+  {
+   "id": 313,
+   "type": "message",
+   "date": "2018-09-08T23:49:00",
+   "date_unixtime": "1536461340",
+   "text": "the bass line is stuck in my head",
+   "from": "Alex Rivera"
+  },
+  {
+   "id": 314,
+   "type": "message",
+   "date": "2018-09-15T21:43:00",
+   "date_unixtime": "1537058580",
+   "text": "practice moved to wednesday",
+   "from": "Mario"
+  },
+  {
+   "id": 315,
+   "type": "message",
+   "date": "2018-09-18T10:34:00",
+   "date_unixtime": "1537277640",
+   "text": "the bass line is stuck in my head",
+   "from": "Mario"
+  },
+  {
+   "id": 316,
+   "type": "message",
+   "date": "2018-09-18T10:42:00",
+   "date_unixtime": "1537278120",
+   "text": "listen to this demo, 30 seconds, tell me the drums aren't perfect",
+   "from": "Alex Rivera"
+  },
+  {
+   "id": 317,
+   "type": "message",
+   "date": "2018-09-19T16:17:00",
+   "date_unixtime": "1537384620",
+   "text": "practice moved to wednesday",
+   "from": "Mario"
+  },
+  {
+   "id": 318,
+   "type": "message",
+   "date": "2018-09-21T13:19:00",
+   "date_unixtime": "1537546740",
+   "text": "listen to this demo, 30 seconds, tell me the drums aren't perfect",
+   "from": "Alex Rivera"
+  },
+  {
+   "id": 319,
+   "type": "message",
+   "date": "2018-10-08T10:22:00",
+   "date_unixtime": "1539004920",
+   "text": "practice moved to wednesday",
+   "from": "Mario"
+  },
+  {
+   "id": 320,
+   "type": "message",
+   "date": "2018-10-10T09:44:00",
+   "date_unixtime": "1539175440",
+   "text": "I'm bringing the bad keyboard",
+   "from": "Alex Rivera"
+  },
+  {
+   "id": 321,
+   "type": "message",
+   "date": "2018-10-10T21:52:00",
+   "date_unixtime": "1539219120",
    "text": "the venue is called The Ladder?? incredible",
    "from": "Alex Rivera"
   },
   {
-   "id": 107,
+   "id": 322,
    "type": "message",
-   "date": "2020-02-06T15:21:00",
-   "date_unixtime": "1581013260",
+   "date": "2018-10-19T17:58:00",
+   "date_unixtime": "1539982680",
+   "text": "I'm bringing the bad keyboard",
+   "from": "Mario"
+  },
+  {
+   "id": 323,
+   "type": "message",
+   "date": "2018-10-27T19:02:00",
+   "date_unixtime": "1540677720",
+   "text": "practice moved to wednesday",
+   "from": "Alex Rivera"
+  },
+  {
+   "id": 324,
+   "type": "message",
+   "date": "2018-11-11T20:39:00",
+   "date_unixtime": "1541979540",
+   "text": "practice moved to wednesday",
+   "from": "Alex Rivera"
+  },
+  {
+   "id": 325,
+   "type": "message",
+   "date": "2018-11-16T15:59:00",
+   "date_unixtime": "1542394740",
+   "text": "I'm bringing the bad keyboard",
+   "from": "Alex Rivera"
+  },
+  {
+   "id": 326,
+   "type": "message",
+   "date": "2018-11-18T22:08:00",
+   "date_unixtime": "1542589680",
+   "text": "listen to this demo, 30 seconds, tell me the drums aren't perfect",
+   "from": "Mario"
+  },
+  {
+   "id": 327,
+   "type": "message",
+   "date": "2018-12-14T15:24:00",
+   "date_unixtime": "1544811840",
+   "text": "listen to this demo, 30 seconds, tell me the drums aren't perfect",
+   "from": "Mario"
+  },
+  {
+   "id": 328,
+   "type": "message",
+   "date": "2019-01-11T14:02:00",
+   "date_unixtime": "1547226120",
+   "text": "new song idea: it's just one chord for 4 minutes",
+   "from": "Mario"
+  },
+  {
+   "id": 329,
+   "type": "message",
+   "date": "2019-01-16T18:13:00",
+   "date_unixtime": "1547673180",
+   "text": "I'm bringing the bad keyboard",
+   "from": "Mario"
+  },
+  {
+   "id": 330,
+   "type": "message",
+   "date": "2019-01-16T18:59:00",
+   "date_unixtime": "1547675940",
+   "text": "listen to this demo, 30 seconds, tell me the drums aren't perfect",
+   "from": "Alex Rivera"
+  },
+  {
+   "id": 331,
+   "type": "message",
+   "date": "2019-01-19T10:30:00",
+   "date_unixtime": "1547904600",
+   "text": "I'm running late, save me a soda",
+   "from": "Alex Rivera"
+  },
+  {
+   "id": 332,
+   "type": "message",
+   "date": "2019-01-19T17:14:00",
+   "date_unixtime": "1547928840",
+   "text": "I'm bringing the bad keyboard",
+   "from": "Alex Rivera"
+  },
+  {
+   "id": 333,
+   "type": "message",
+   "date": "2019-01-24T20:27:00",
+   "date_unixtime": "1548372420",
    "text": "the venue is called The Ladder?? incredible",
    "from": "Alex Rivera"
   },
   {
-   "id": 108,
+   "id": 334,
+   "type": "message",
+   "date": "2019-02-01T16:53:00",
+   "date_unixtime": "1549050780",
+   "text": "I'm running late, save me a soda",
+   "from": "Alex Rivera"
+  },
+  {
+   "id": 335,
+   "type": "message",
+   "date": "2019-02-04T22:14:00",
+   "date_unixtime": "1549329240",
+   "text": "I'm running late, save me a soda",
+   "from": "Mario"
+  },
+  {
+   "id": 336,
+   "type": "message",
+   "date": "2019-02-09T10:42:00",
+   "date_unixtime": "1549719720",
+   "text": "listen to this demo, 30 seconds, tell me the drums aren't perfect",
+   "from": "Mario"
+  },
+  {
+   "id": 337,
+   "type": "message",
+   "date": "2019-02-12T18:50:00",
+   "date_unixtime": "1550008200",
+   "text": "the venue is called The Ladder?? incredible",
+   "from": "Mario"
+  },
+  {
+   "id": 338,
+   "type": "message",
+   "date": "2019-02-17T18:49:00",
+   "date_unixtime": "1550440140",
+   "text": "the bass line is stuck in my head",
+   "from": "Mario"
+  },
+  {
+   "id": 339,
+   "type": "message",
+   "date": "2019-02-24T18:38:00",
+   "date_unixtime": "1551044280",
+   "text": "practice moved to wednesday",
+   "from": "Mario"
+  },
+  {
+   "id": 340,
+   "type": "message",
+   "date": "2019-02-26T13:25:00",
+   "date_unixtime": "1551198300",
+   "text": "listen to this demo, 30 seconds, tell me the drums aren't perfect",
+   "from": "Alex Rivera"
+  },
+  {
+   "id": 341,
+   "type": "message",
+   "date": "2019-03-02T21:24:00",
+   "date_unixtime": "1551572640",
+   "text": "the bass line is stuck in my head",
+   "from": "Mario"
+  },
+  {
+   "id": 342,
+   "type": "message",
+   "date": "2019-03-03T16:36:00",
+   "date_unixtime": "1551641760",
+   "text": "the venue is called The Ladder?? incredible",
+   "from": "Alex Rivera"
+  },
+  {
+   "id": 343,
+   "type": "message",
+   "date": "2019-03-03T23:55:00",
+   "date_unixtime": "1551668100",
+   "text": "practice moved to wednesday",
+   "from": "Mario"
+  },
+  {
+   "id": 344,
+   "type": "message",
+   "date": "2019-03-09T22:06:00",
+   "date_unixtime": "1552179960",
+   "text": "the bass line is stuck in my head",
+   "from": "Alex Rivera"
+  },
+  {
+   "id": 345,
+   "type": "message",
+   "date": "2019-03-16T17:03:00",
+   "date_unixtime": "1552766580",
+   "text": "listen to this demo, 30 seconds, tell me the drums aren't perfect",
+   "from": "Alex Rivera"
+  },
+  {
+   "id": 346,
+   "type": "message",
+   "date": "2019-03-19T20:15:00",
+   "date_unixtime": "1553037300",
+   "text": "the bass line is stuck in my head",
+   "from": "Mario"
+  },
+  {
+   "id": 347,
+   "type": "message",
+   "date": "2019-04-09T11:22:00",
+   "date_unixtime": "1554819720",
+   "text": "practice moved to wednesday",
+   "from": "Mario"
+  },
+  {
+   "id": 348,
+   "type": "message",
+   "date": "2019-04-09T18:02:00",
+   "date_unixtime": "1554843720",
+   "text": "new song idea: it's just one chord for 4 minutes",
+   "from": "Mario"
+  },
+  {
+   "id": 349,
+   "type": "message",
+   "date": "2019-04-13T21:04:00",
+   "date_unixtime": "1555200240",
+   "text": "listen to this demo, 30 seconds, tell me the drums aren't perfect",
+   "from": "Alex Rivera"
+  },
+  {
+   "id": 350,
+   "type": "message",
+   "date": "2019-04-15T11:19:00",
+   "date_unixtime": "1555337940",
+   "text": "I'm running late, save me a soda",
+   "from": "Alex Rivera"
+  },
+  {
+   "id": 351,
+   "type": "message",
+   "date": "2019-04-18T16:30:00",
+   "date_unixtime": "1555615800",
+   "text": "the venue is called The Ladder?? incredible",
+   "from": "Mario"
+  },
+  {
+   "id": 352,
+   "type": "message",
+   "date": "2019-04-22T21:23:00",
+   "date_unixtime": "1555978980",
+   "text": "I'm running late, save me a soda",
+   "from": "Mario"
+  },
+  {
+   "id": 353,
+   "type": "message",
+   "date": "2019-04-25T18:21:00",
+   "date_unixtime": "1556227260",
+   "text": "new song idea: it's just one chord for 4 minutes",
+   "from": "Mario"
+  },
+  {
+   "id": 354,
+   "type": "message",
+   "date": "2019-04-27T10:55:00",
+   "date_unixtime": "1556373300",
+   "text": "the bass line is stuck in my head",
+   "from": "Mario"
+  },
+  {
+   "id": 355,
+   "type": "message",
+   "date": "2019-05-02T10:11:00",
+   "date_unixtime": "1556802660",
+   "text": "the venue is called The Ladder?? incredible",
+   "from": "Alex Rivera"
+  },
+  {
+   "id": 356,
+   "type": "message",
+   "date": "2019-05-03T12:04:00",
+   "date_unixtime": "1556895840",
+   "text": "I'm running late, save me a soda",
+   "from": "Mario"
+  },
+  {
+   "id": 357,
+   "type": "message",
+   "date": "2019-05-04T22:00:00",
+   "date_unixtime": "1557018000",
+   "text": "I'm running late, save me a soda",
+   "from": "Alex Rivera"
+  },
+  {
+   "id": 358,
+   "type": "message",
+   "date": "2019-05-05T15:54:00",
+   "date_unixtime": "1557082440",
+   "text": "listen to this demo, 30 seconds, tell me the drums aren't perfect",
+   "from": "Alex Rivera"
+  },
+  {
+   "id": 359,
+   "type": "message",
+   "date": "2019-05-11T19:43:00",
+   "date_unixtime": "1557614580",
+   "text": "I'm bringing the bad keyboard",
+   "from": "Mario"
+  },
+  {
+   "id": 360,
+   "type": "message",
+   "date": "2019-05-16T23:39:00",
+   "date_unixtime": "1558060740",
+   "text": "new song idea: it's just one chord for 4 minutes",
+   "from": "Alex Rivera"
+  },
+  {
+   "id": 361,
+   "type": "message",
+   "date": "2019-05-19T19:03:00",
+   "date_unixtime": "1558303380",
+   "text": "new song idea: it's just one chord for 4 minutes",
+   "from": "Alex Rivera"
+  },
+  {
+   "id": 362,
+   "type": "message",
+   "date": "2019-06-10T19:18:00",
+   "date_unixtime": "1560205080",
+   "text": "I'm running late, save me a soda",
+   "from": "Mario"
+  },
+  {
+   "id": 363,
+   "type": "message",
+   "date": "2019-06-15T09:56:00",
+   "date_unixtime": "1560603360",
+   "text": "the bass line is stuck in my head",
+   "from": "Alex Rivera"
+  },
+  {
+   "id": 364,
+   "type": "message",
+   "date": "2019-06-16T13:55:00",
+   "date_unixtime": "1560704100",
+   "text": "I'm bringing the bad keyboard",
+   "from": "Alex Rivera"
+  },
+  {
+   "id": 365,
+   "type": "message",
+   "date": "2019-06-22T14:59:00",
+   "date_unixtime": "1561226340",
+   "text": "I'm bringing the bad keyboard",
+   "from": "Mario"
+  },
+  {
+   "id": 366,
+   "type": "message",
+   "date": "2019-07-16T16:56:00",
+   "date_unixtime": "1563306960",
+   "text": "I'm running late, save me a soda",
+   "from": "Alex Rivera"
+  },
+  {
+   "id": 367,
+   "type": "message",
+   "date": "2019-07-17T11:28:00",
+   "date_unixtime": "1563373680",
+   "text": "the venue is called The Ladder?? incredible",
+   "from": "Alex Rivera"
+  },
+  {
+   "id": 368,
+   "type": "message",
+   "date": "2019-08-02T20:28:00",
+   "date_unixtime": "1564788480",
+   "text": "I'm running late, save me a soda",
+   "from": "Alex Rivera"
+  },
+  {
+   "id": 369,
+   "type": "message",
+   "date": "2019-08-03T09:58:00",
+   "date_unixtime": "1564837080",
+   "text": "practice moved to wednesday",
+   "from": "Mario"
+  },
+  {
+   "id": 370,
+   "type": "message",
+   "date": "2019-08-17T12:13:00",
+   "date_unixtime": "1566054780",
+   "text": "the venue is called The Ladder?? incredible",
+   "from": "Alex Rivera"
+  },
+  {
+   "id": 371,
+   "type": "message",
+   "date": "2019-08-23T21:57:00",
+   "date_unixtime": "1566608220",
+   "text": "the venue is called The Ladder?? incredible",
+   "from": "Alex Rivera"
+  },
+  {
+   "id": 372,
+   "type": "message",
+   "date": "2019-08-26T14:02:00",
+   "date_unixtime": "1566838920",
+   "text": "I'm running late, save me a soda",
+   "from": "Alex Rivera"
+  },
+  {
+   "id": 373,
+   "type": "message",
+   "date": "2019-09-04T19:54:00",
+   "date_unixtime": "1567637640",
+   "text": "the bass line is stuck in my head",
+   "from": "Alex Rivera"
+  },
+  {
+   "id": 374,
+   "type": "message",
+   "date": "2019-09-07T14:20:00",
+   "date_unixtime": "1567876800",
+   "text": "the bass line is stuck in my head",
+   "from": "Mario"
+  },
+  {
+   "id": 375,
+   "type": "message",
+   "date": "2019-09-08T10:42:00",
+   "date_unixtime": "1567950120",
+   "text": "the bass line is stuck in my head",
+   "from": "Mario"
+  },
+  {
+   "id": 376,
+   "type": "message",
+   "date": "2019-10-05T16:34:00",
+   "date_unixtime": "1570304040",
+   "text": "I'm bringing the bad keyboard",
+   "from": "Alex Rivera"
+  },
+  {
+   "id": 377,
+   "type": "message",
+   "date": "2019-10-11T22:07:00",
+   "date_unixtime": "1570842420",
+   "text": "the bass line is stuck in my head",
+   "from": "Alex Rivera"
+  },
+  {
+   "id": 378,
+   "type": "message",
+   "date": "2019-10-13T16:01:00",
+   "date_unixtime": "1570993260",
+   "text": "new song idea: it's just one chord for 4 minutes",
+   "from": "Mario"
+  },
+  {
+   "id": 379,
+   "type": "message",
+   "date": "2019-10-15T22:15:00",
+   "date_unixtime": "1571188500",
+   "text": "I'm running late, save me a soda",
+   "from": "Mario"
+  },
+  {
+   "id": 380,
+   "type": "message",
+   "date": "2019-10-24T13:24:00",
+   "date_unixtime": "1571934240",
+   "text": "practice moved to wednesday",
+   "from": "Alex Rivera"
+  },
+  {
+   "id": 381,
+   "type": "message",
+   "date": "2019-11-03T16:11:00",
+   "date_unixtime": "1572808260",
+   "text": "listen to this demo, 30 seconds, tell me the drums aren't perfect",
+   "from": "Alex Rivera"
+  },
+  {
+   "id": 382,
+   "type": "message",
+   "date": "2019-11-11T09:44:00",
+   "date_unixtime": "1573476240",
+   "text": "I'm bringing the bad keyboard",
+   "from": "Alex Rivera"
+  },
+  {
+   "id": 383,
+   "type": "message",
+   "date": "2019-11-20T12:07:00",
+   "date_unixtime": "1574262420",
+   "text": "listen to this demo, 30 seconds, tell me the drums aren't perfect",
+   "from": "Alex Rivera"
+  },
+  {
+   "id": 384,
+   "type": "message",
+   "date": "2019-11-26T19:21:00",
+   "date_unixtime": "1574806860",
+   "text": "I'm running late, save me a soda",
+   "from": "Mario"
+  },
+  {
+   "id": 385,
+   "type": "message",
+   "date": "2019-12-14T20:53:00",
+   "date_unixtime": "1576367580",
+   "text": "I'm running late, save me a soda",
+   "from": "Mario"
+  },
+  {
+   "id": 386,
+   "type": "message",
+   "date": "2019-12-21T09:01:00",
+   "date_unixtime": "1576929660",
+   "text": "new song idea: it's just one chord for 4 minutes",
+   "from": "Mario"
+  },
+  {
+   "id": 387,
+   "type": "message",
+   "date": "2019-12-25T21:50:00",
+   "date_unixtime": "1577321400",
+   "text": "I'm bringing the bad keyboard",
+   "from": "Alex Rivera"
+  },
+  {
+   "id": 388,
+   "type": "message",
+   "date": "2020-01-03T12:30:00",
+   "date_unixtime": "1578065400",
+   "text": "new song idea: it's just one chord for 4 minutes",
+   "from": "Mario"
+  },
+  {
+   "id": 389,
+   "type": "message",
+   "date": "2020-01-24T12:57:00",
+   "date_unixtime": "1579881420",
+   "text": "the bass line is stuck in my head",
+   "from": "Alex Rivera"
+  },
+  {
+   "id": 390,
+   "type": "message",
+   "date": "2020-02-02T16:14:00",
+   "date_unixtime": "1580670840",
+   "text": "the venue is called The Ladder?? incredible",
+   "from": "Alex Rivera"
+  },
+  {
+   "id": 391,
+   "type": "message",
+   "date": "2020-02-05T09:45:00",
+   "date_unixtime": "1580906700",
+   "text": "new song idea: it's just one chord for 4 minutes",
+   "from": "Alex Rivera"
+  },
+  {
+   "id": 392,
+   "type": "message",
+   "date": "2020-02-05T12:53:00",
+   "date_unixtime": "1580917980",
+   "text": "practice moved to wednesday",
+   "from": "Alex Rivera"
+  },
+  {
+   "id": 393,
+   "type": "message",
+   "date": "2020-02-07T16:07:00",
+   "date_unixtime": "1581102420",
+   "text": "I'm running late, save me a soda",
+   "from": "Mario"
+  },
+  {
+   "id": 394,
+   "type": "message",
+   "date": "2020-02-07T17:09:00",
+   "date_unixtime": "1581106140",
+   "text": "practice moved to wednesday",
+   "from": "Alex Rivera"
+  },
+  {
+   "id": 395,
    "type": "message",
    "date": "2020-02-08T20:11:00",
    "date_unixtime": "1581203460",
@@ -868,7 +3164,7 @@
    "from": "Mario"
   },
   {
-   "id": 109,
+   "id": 396,
    "type": "message",
    "date": "2020-02-08T20:20:00",
    "date_unixtime": "1581204000",
@@ -876,7 +3172,63 @@
    "from": "Alex Rivera"
   },
   {
-   "id": 110,
+   "id": 397,
+   "type": "message",
+   "date": "2020-02-19T13:54:00",
+   "date_unixtime": "1582131240",
+   "text": "I'm bringing the bad keyboard",
+   "from": "Mario"
+  },
+  {
+   "id": 398,
+   "type": "message",
+   "date": "2020-02-20T12:13:00",
+   "date_unixtime": "1582211580",
+   "text": "practice moved to wednesday",
+   "from": "Mario"
+  },
+  {
+   "id": 399,
+   "type": "message",
+   "date": "2020-02-23T21:24:00",
+   "date_unixtime": "1582503840",
+   "text": "practice moved to wednesday",
+   "from": "Mario"
+  },
+  {
+   "id": 400,
+   "type": "message",
+   "date": "2020-02-25T22:07:00",
+   "date_unixtime": "1582679220",
+   "text": "new song idea: it's just one chord for 4 minutes",
+   "from": "Alex Rivera"
+  },
+  {
+   "id": 401,
+   "type": "message",
+   "date": "2020-03-02T22:27:00",
+   "date_unixtime": "1583198820",
+   "text": "I'm running late, save me a soda",
+   "from": "Mario"
+  },
+  {
+   "id": 402,
+   "type": "message",
+   "date": "2020-03-09T14:32:00",
+   "date_unixtime": "1583775120",
+   "text": "I'm bringing the bad keyboard",
+   "from": "Mario"
+  },
+  {
+   "id": 403,
+   "type": "message",
+   "date": "2020-03-13T20:30:00",
+   "date_unixtime": "1584142200",
+   "text": "practice moved to wednesday",
+   "from": "Mario"
+  },
+  {
+   "id": 404,
    "type": "message",
    "date": "2020-03-14T12:02:00",
    "date_unixtime": "1584198120",
@@ -884,140 +3236,428 @@
    "from": "Mario"
   },
   {
-   "id": 111,
+   "id": 405,
    "type": "message",
-   "date": "2020-03-14T20:00:00",
-   "date_unixtime": "1584226800",
-   "text": "the bass line is stuck in my head",
-   "from": "Alex Rivera"
-  },
-  {
-   "id": 112,
-   "type": "message",
-   "date": "2020-03-25T10:16:00",
-   "date_unixtime": "1585142160",
-   "text": "new song idea: it's just one chord for 4 minutes",
-   "from": "Alex Rivera"
-  },
-  {
-   "id": 113,
-   "type": "message",
-   "date": "2020-04-03T15:55:00",
-   "date_unixtime": "1585940100",
-   "text": "listen to this demo, 30 seconds, tell me the drums aren't perfect",
-   "from": "Alex Rivera"
-  },
-  {
-   "id": 114,
-   "type": "message",
-   "date": "2020-04-20T09:51:00",
-   "date_unixtime": "1587387060",
+   "date": "2020-03-16T13:41:00",
+   "date_unixtime": "1584376860",
    "text": "the venue is called The Ladder?? incredible",
+   "from": "Mario"
+  },
+  {
+   "id": 406,
+   "type": "message",
+   "date": "2020-03-17T09:52:00",
+   "date_unixtime": "1584449520",
+   "text": "the bass line is stuck in my head",
+   "from": "Mario"
+  },
+  {
+   "id": 407,
+   "type": "message",
+   "date": "2020-03-22T17:37:00",
+   "date_unixtime": "1584909420",
+   "text": "the venue is called The Ladder?? incredible",
+   "from": "Mario"
+  },
+  {
+   "id": 408,
+   "type": "message",
+   "date": "2020-03-22T18:00:00",
+   "date_unixtime": "1584910800",
+   "text": "new song idea: it's just one chord for 4 minutes",
    "from": "Alex Rivera"
   },
   {
-   "id": 115,
+   "id": 409,
    "type": "message",
-   "date": "2020-06-02T17:37:00",
-   "date_unixtime": "1591130220",
+   "date": "2020-04-07T15:30:00",
+   "date_unixtime": "1586284200",
+   "text": "the bass line is stuck in my head",
+   "from": "Mario"
+  },
+  {
+   "id": 410,
+   "type": "message",
+   "date": "2020-04-07T23:11:00",
+   "date_unixtime": "1586311860",
+   "text": "practice moved to wednesday",
+   "from": "Mario"
+  },
+  {
+   "id": 411,
+   "type": "message",
+   "date": "2020-04-12T12:44:00",
+   "date_unixtime": "1586706240",
    "text": "the bass line is stuck in my head",
    "from": "Alex Rivera"
   },
   {
-   "id": 116,
+   "id": 412,
    "type": "message",
-   "date": "2020-06-10T20:04:00",
-   "date_unixtime": "1591830240",
-   "text": "the bass line is stuck in my head",
-   "from": "Alex Rivera"
+   "date": "2020-04-14T22:47:00",
+   "date_unixtime": "1586915220",
+   "text": "new song idea: it's just one chord for 4 minutes",
+   "from": "Mario"
   },
   {
-   "id": 117,
+   "id": 413,
    "type": "message",
-   "date": "2020-06-20T16:03:00",
-   "date_unixtime": "1592679780",
+   "date": "2020-04-22T19:35:00",
+   "date_unixtime": "1587594900",
+   "text": "I'm running late, save me a soda",
+   "from": "Mario"
+  },
+  {
+   "id": 414,
+   "type": "message",
+   "date": "2020-04-26T19:38:00",
+   "date_unixtime": "1587940680",
+   "text": "practice moved to wednesday",
+   "from": "Mario"
+  },
+  {
+   "id": 415,
+   "type": "message",
+   "date": "2020-05-04T22:53:00",
+   "date_unixtime": "1588643580",
+   "text": "I'm bringing the bad keyboard",
+   "from": "Mario"
+  },
+  {
+   "id": 416,
+   "type": "message",
+   "date": "2020-05-09T15:42:00",
+   "date_unixtime": "1589049720",
    "text": "listen to this demo, 30 seconds, tell me the drums aren't perfect",
    "from": "Alex Rivera"
   },
   {
-   "id": 118,
+   "id": 417,
    "type": "message",
-   "date": "2020-07-12T22:02:00",
-   "date_unixtime": "1594602120",
-   "text": "new song idea: it's just one chord for 4 minutes",
-   "from": "Alex Rivera"
-  },
-  {
-   "id": 119,
-   "type": "message",
-   "date": "2020-07-13T09:23:00",
-   "date_unixtime": "1594642980",
-   "text": "I'm bringing the bad keyboard",
-   "from": "Alex Rivera"
-  },
-  {
-   "id": 120,
-   "type": "message",
-   "date": "2020-07-22T17:52:00",
-   "date_unixtime": "1595451120",
-   "text": "new song idea: it's just one chord for 4 minutes",
+   "date": "2020-05-24T17:47:00",
+   "date_unixtime": "1590353220",
+   "text": "listen to this demo, 30 seconds, tell me the drums aren't perfect",
    "from": "Mario"
   },
   {
-   "id": 121,
+   "id": 418,
    "type": "message",
-   "date": "2020-07-23T17:22:00",
-   "date_unixtime": "1595535720",
+   "date": "2020-05-27T14:55:00",
+   "date_unixtime": "1590602100",
    "text": "I'm running late, save me a soda",
-   "from": "Alex Rivera"
-  },
-  {
-   "id": 122,
-   "type": "message",
-   "date": "2020-08-02T12:53:00",
-   "date_unixtime": "1596383580",
-   "text": "new song idea: it's just one chord for 4 minutes",
    "from": "Mario"
   },
   {
-   "id": 123,
+   "id": 419,
    "type": "message",
-   "date": "2020-08-23T21:55:00",
-   "date_unixtime": "1598230500",
-   "text": "new song idea: it's just one chord for 4 minutes",
-   "from": "Mario"
-  },
-  {
-   "id": 124,
-   "type": "message",
-   "date": "2020-09-02T17:04:00",
-   "date_unixtime": "1599077040",
+   "date": "2020-06-01T09:33:00",
+   "date_unixtime": "1591014780",
    "text": "practice moved to wednesday",
    "from": "Alex Rivera"
   },
   {
-   "id": 125,
+   "id": 420,
    "type": "message",
-   "date": "2020-10-19T11:33:00",
-   "date_unixtime": "1603117980",
+   "date": "2020-06-09T09:18:00",
+   "date_unixtime": "1591705080",
+   "text": "listen to this demo, 30 seconds, tell me the drums aren't perfect",
+   "from": "Alex Rivera"
+  },
+  {
+   "id": 421,
+   "type": "message",
+   "date": "2020-06-20T13:51:00",
+   "date_unixtime": "1592671860",
+   "text": "I'm bringing the bad keyboard",
+   "from": "Alex Rivera"
+  },
+  {
+   "id": 422,
+   "type": "message",
+   "date": "2020-06-24T17:33:00",
+   "date_unixtime": "1593030780",
+   "text": "the venue is called The Ladder?? incredible",
+   "from": "Alex Rivera"
+  },
+  {
+   "id": 423,
+   "type": "message",
+   "date": "2020-07-02T20:18:00",
+   "date_unixtime": "1593731880",
+   "text": "the venue is called The Ladder?? incredible",
+   "from": "Alex Rivera"
+  },
+  {
+   "id": 424,
+   "type": "message",
+   "date": "2020-07-03T18:38:00",
+   "date_unixtime": "1593812280",
+   "text": "new song idea: it's just one chord for 4 minutes",
+   "from": "Mario"
+  },
+  {
+   "id": 425,
+   "type": "message",
+   "date": "2020-07-05T15:35:00",
+   "date_unixtime": "1593974100",
+   "text": "the bass line is stuck in my head",
+   "from": "Alex Rivera"
+  },
+  {
+   "id": 426,
+   "type": "message",
+   "date": "2020-07-05T17:34:00",
+   "date_unixtime": "1593981240",
+   "text": "I'm running late, save me a soda",
+   "from": "Mario"
+  },
+  {
+   "id": 427,
+   "type": "message",
+   "date": "2020-07-06T11:48:00",
+   "date_unixtime": "1594046880",
+   "text": "listen to this demo, 30 seconds, tell me the drums aren't perfect",
+   "from": "Alex Rivera"
+  },
+  {
+   "id": 428,
+   "type": "message",
+   "date": "2020-07-09T18:57:00",
+   "date_unixtime": "1594331820",
+   "text": "the venue is called The Ladder?? incredible",
+   "from": "Alex Rivera"
+  },
+  {
+   "id": 429,
+   "type": "message",
+   "date": "2020-07-22T17:51:00",
+   "date_unixtime": "1595451060",
+   "text": "practice moved to wednesday",
+   "from": "Mario"
+  },
+  {
+   "id": 430,
+   "type": "message",
+   "date": "2020-07-24T15:15:00",
+   "date_unixtime": "1595614500",
+   "text": "new song idea: it's just one chord for 4 minutes",
+   "from": "Alex Rivera"
+  },
+  {
+   "id": 431,
+   "type": "message",
+   "date": "2020-08-02T17:18:00",
+   "date_unixtime": "1596399480",
+   "text": "new song idea: it's just one chord for 4 minutes",
+   "from": "Mario"
+  },
+  {
+   "id": 432,
+   "type": "message",
+   "date": "2020-08-04T17:03:00",
+   "date_unixtime": "1596571380",
+   "text": "new song idea: it's just one chord for 4 minutes",
+   "from": "Mario"
+  },
+  {
+   "id": 433,
+   "type": "message",
+   "date": "2020-08-07T13:16:00",
+   "date_unixtime": "1596816960",
+   "text": "the venue is called The Ladder?? incredible",
+   "from": "Mario"
+  },
+  {
+   "id": 434,
+   "type": "message",
+   "date": "2020-08-07T21:47:00",
+   "date_unixtime": "1596847620",
+   "text": "new song idea: it's just one chord for 4 minutes",
+   "from": "Alex Rivera"
+  },
+  {
+   "id": 435,
+   "type": "message",
+   "date": "2020-08-11T21:06:00",
+   "date_unixtime": "1597190760",
+   "text": "listen to this demo, 30 seconds, tell me the drums aren't perfect",
+   "from": "Mario"
+  },
+  {
+   "id": 436,
+   "type": "message",
+   "date": "2020-08-12T09:42:00",
+   "date_unixtime": "1597236120",
+   "text": "the venue is called The Ladder?? incredible",
+   "from": "Mario"
+  },
+  {
+   "id": 437,
+   "type": "message",
+   "date": "2020-08-14T13:52:00",
+   "date_unixtime": "1597423920",
+   "text": "the bass line is stuck in my head",
+   "from": "Mario"
+  },
+  {
+   "id": 438,
+   "type": "message",
+   "date": "2020-08-23T12:05:00",
+   "date_unixtime": "1598195100",
+   "text": "new song idea: it's just one chord for 4 minutes",
+   "from": "Alex Rivera"
+  },
+  {
+   "id": 439,
+   "type": "message",
+   "date": "2020-09-06T14:15:00",
+   "date_unixtime": "1599412500",
+   "text": "practice moved to wednesday",
+   "from": "Mario"
+  },
+  {
+   "id": 440,
+   "type": "message",
+   "date": "2020-09-26T17:06:00",
+   "date_unixtime": "1601150760",
+   "text": "the bass line is stuck in my head",
+   "from": "Alex Rivera"
+  },
+  {
+   "id": 441,
+   "type": "message",
+   "date": "2020-09-27T22:42:00",
+   "date_unixtime": "1601257320",
    "text": "I'm running late, save me a soda",
    "from": "Alex Rivera"
   },
   {
-   "id": 126,
+   "id": 442,
    "type": "message",
-   "date": "2020-11-02T11:15:00",
-   "date_unixtime": "1604326500",
+   "date": "2020-10-03T14:15:00",
+   "date_unixtime": "1601745300",
+   "text": "new song idea: it's just one chord for 4 minutes",
+   "from": "Alex Rivera"
+  },
+  {
+   "id": 443,
+   "type": "message",
+   "date": "2020-10-13T20:10:00",
+   "date_unixtime": "1602630600",
+   "text": "I'm running late, save me a soda",
+   "from": "Alex Rivera"
+  },
+  {
+   "id": 444,
+   "type": "message",
+   "date": "2020-10-14T20:04:00",
+   "date_unixtime": "1602716640",
+   "text": "the venue is called The Ladder?? incredible",
+   "from": "Mario"
+  },
+  {
+   "id": 445,
+   "type": "message",
+   "date": "2020-11-06T22:24:00",
+   "date_unixtime": "1604712240",
    "text": "the bass line is stuck in my head",
    "from": "Mario"
   },
   {
-   "id": 127,
+   "id": 446,
    "type": "message",
-   "date": "2020-11-16T10:26:00",
-   "date_unixtime": "1605533160",
+   "date": "2020-11-10T14:43:00",
+   "date_unixtime": "1605030180",
+   "text": "new song idea: it's just one chord for 4 minutes",
+   "from": "Mario"
+  },
+  {
+   "id": 447,
+   "type": "message",
+   "date": "2020-11-18T22:27:00",
+   "date_unixtime": "1605749220",
    "text": "the bass line is stuck in my head",
    "from": "Mario"
+  },
+  {
+   "id": 448,
+   "type": "message",
+   "date": "2020-11-23T17:41:00",
+   "date_unixtime": "1606164060",
+   "text": "I'm bringing the bad keyboard",
+   "from": "Alex Rivera"
+  },
+  {
+   "id": 449,
+   "type": "message",
+   "date": "2020-11-24T22:20:00",
+   "date_unixtime": "1606267200",
+   "text": "I'm bringing the bad keyboard",
+   "from": "Mario"
+  },
+  {
+   "id": 450,
+   "type": "message",
+   "date": "2020-11-26T15:21:00",
+   "date_unixtime": "1606414860",
+   "text": "I'm running late, save me a soda",
+   "from": "Mario"
+  },
+  {
+   "id": 451,
+   "type": "message",
+   "date": "2020-12-01T15:51:00",
+   "date_unixtime": "1606848660",
+   "text": "I'm bringing the bad keyboard",
+   "from": "Alex Rivera"
+  },
+  {
+   "id": 452,
+   "type": "message",
+   "date": "2020-12-06T09:40:00",
+   "date_unixtime": "1607258400",
+   "text": "I'm running late, save me a soda",
+   "from": "Mario"
+  },
+  {
+   "id": 453,
+   "type": "message",
+   "date": "2020-12-06T10:10:00",
+   "date_unixtime": "1607260200",
+   "text": "the bass line is stuck in my head",
+   "from": "Mario"
+  },
+  {
+   "id": 454,
+   "type": "message",
+   "date": "2020-12-06T22:29:00",
+   "date_unixtime": "1607304540",
+   "text": "new song idea: it's just one chord for 4 minutes",
+   "from": "Mario"
+  },
+  {
+   "id": 455,
+   "type": "message",
+   "date": "2020-12-17T11:43:00",
+   "date_unixtime": "1608216180",
+   "text": "new song idea: it's just one chord for 4 minutes",
+   "from": "Mario"
+  },
+  {
+   "id": 456,
+   "type": "message",
+   "date": "2020-12-17T22:03:00",
+   "date_unixtime": "1608253380",
+   "text": "new song idea: it's just one chord for 4 minutes",
+   "from": "Alex Rivera"
+  },
+  {
+   "id": 457,
+   "type": "message",
+   "date": "2020-12-19T21:15:00",
+   "date_unixtime": "1608423300",
+   "text": "new song idea: it's just one chord for 4 minutes",
+   "from": "Alex Rivera"
   }
  ]
 }

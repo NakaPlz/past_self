@@ -47,6 +47,7 @@ class AskRequest(BaseModel):
     sources: Optional[list[str]] = None
     budget_tokens: int = DEFAULT_CONTEXT_BUDGET
     lang: str = "en"
+    reasoning: Optional[str] = None
 
 
 def _rebuild(owner: Optional[str] = None) -> Corpus:
@@ -156,6 +157,7 @@ def ask_endpoint(req: AskRequest) -> dict:
     corpus: Optional[Corpus] = state["corpus"]
     if not corpus:
         raise HTTPException(status_code=400, detail="No archive loaded. Upload your exports first.")
+    reasoning = req.reasoning if req.reasoning in ("low", "high", "max") else None
     try:
         answer = ask(
             corpus,
@@ -167,6 +169,7 @@ def ask_endpoint(req: AskRequest) -> dict:
             sources=req.sources,
             budget_tokens=req.budget_tokens,
             lang=req.lang,
+            reasoning_effort=reasoning,
         )
     except ValueError as exc:
         raise HTTPException(status_code=400, detail=str(exc)) from exc
